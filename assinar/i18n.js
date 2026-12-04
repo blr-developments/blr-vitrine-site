@@ -110,6 +110,16 @@
     "Nenhum leilão com data nesta área": "No dated auctions in this area", "Nenhum leilão com esses filtros nesta área.": "No auctions match these filters in this area.",
     "Lotes nesta área": "Lots in this area", "Lotes do leilão": "Lots in this auction", "← Todos os leilões": "← All auctions", "Mostrar mais #": "Show # more",
     "Mais # leilões: escolha um estado ou um dia.": "# more auctions: pick a state or a day.", "lista ainda não publicada": "list not published yet",
+    "Leilões nesta área (sem lista publicada)": "Auctions in this area (list not published yet)", "sem análise": "not analyzed", "# leilão": "# auction", "# leilões em # condados": "# auctions in # counties",
+    "# leilão sem lista": "# auction without a list", "# leilões sem lista": "# auctions without a list", "virtual (videoconferência), xerife de Allegheny": "virtual (video conference), Allegheny sheriff",
+    // 03/12: cabeçalho do leilão do calendário sem lista (Flórida), agora aberto pelo marcador do mapa
+    "A lista de lotes deste leilão ainda não foi publicada.": "The lot list for this auction has not been published yet.", "Confira o edital no link acima.": "Check the official notice at the link above.",
+    "A lista de lotes deste leilão ainda não foi publicada ou nenhum lote passa nos filtros.": "The lot list for this auction has not been published yet, or no lot passes the filters.",
+    "depende (lien de governo e alguns municipais sobrevivem; hipoteca comum não)": "it depends (government and some municipal liens survive; an ordinary mortgage does not)",
+    "depende (Confira o edital: o que continua no imóvel depende de qual dívida está sendo vendida.)": "it depends (Check the notice: what stays with the property depends on which debt is being sold.)",
+    "depende (sobra o que o condado não executou; confira o edital)": "it depends (whatever the county did not foreclose remains; check the notice)",
+    "não (Judicial Sale da PA entrega livre e desimpedido)": "no (a PA Judicial Sale conveys free and clear)", "caem com o leilão (Judicial Sale da PA entrega livre e desimpedido)": "wiped out by the sale (a PA Judicial Sale conveys free and clear)",
+    "Land O Lakes": "Land O Lakes", "Distraint (Mobile Home Sem Terreno)": "Distraint (mobile home without land)",
     "A lista de lotes deste leilão ainda não foi publicada": "The lot list for this auction has not been published yet",
     "sem leilão no calendário": "no auction on the calendar", "no critério BLR": "meet BLR criteria", "lote": "lot", "lotes": "lots", "# lote": "# lot", "# lotes": "# lots",
     "# no critério BLR": "# meet BLR criteria", "# leilões": "# auctions", "# leilões · # lotes": "# auctions · # lots", "leilões": "auctions", "leilão": "auction", "Leilão": "Auction",
@@ -421,6 +431,7 @@
     [/^Foto de rua$/, () => "Street photo"],
     [/^(.+), foto de (\S+)$/, (m, a, b) => t(a) + ", photo from " + b],
     [/^Não foi possível carregar os dados \((.*)\)\. Recarregue a página\.$/, (m, a) => "Couldn't load the data (" + a + "). Reload the page."],
+    [/^(.+), (Alasca|Califórnia|Carolina do Norte|Carolina do Sul|Dakota do Norte|Dakota do Sul|Distrito de Colúmbia|Flórida|Geórgia|Havaí|Luisiana|Nova Jersey|Nova York|Novo México|Pensilvânia|Virgínia|Virgínia Ocidental)$/, (m, a, b) => a + ", " + t(b)],   // 03/12: "Hillsborough, Flórida"
     [/^(\d[\d,.]*) (aviso novo|avisos novos)$/, (m, n, a) => n + (a === "aviso novo" ? " new alert" : " new alerts")]
   ];
   const DIAS = {dom: "Sun", seg: "Mon", ter: "Tue", qua: "Wed", qui: "Thu", sex: "Fri", "sáb": "Sat"};

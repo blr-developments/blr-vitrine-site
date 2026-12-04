@@ -177,7 +177,13 @@ button{font:inherit;color:inherit}
 .clu b{font-weight:800;white-space:nowrap}
 .leaflet-marker-icon:hover .clu{transform:translate(-50%,-50%) scale(1.1)}
 @keyframes cluIn{from{opacity:0;transform:translate(-50%,-50%) scale(.6)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-@media (prefers-reduced-motion:reduce){.clu{animation:none;transition:none}}
+/* 03/12: leilão do calendário sem lista publicada (a maioria da Flórida): marcador por condado com o nº de leilões */
+.cal{position:absolute;transform:translate(-50%,-50%);min-width:var(--t);height:var(--t);padding:0 5px;box-sizing:border-box;border-radius:8px;display:grid;place-items:center;cursor:pointer;
+  background:var(--surface);border:2px dashed var(--amber);box-shadow:0 3px 10px rgba(0,0,0,.16);color:var(--amber-ink,#8A5512);font:700 12px/1 var(--f-b);transition:transform .18s var(--ease);animation:cluIn .3s var(--ease) both}
+.cal b{font-weight:800;white-space:nowrap}
+.leaflet-marker-icon:hover .cal{transform:translate(-50%,-50%) scale(1.1)}
+.evsl{border-bottom:2px solid var(--line)}.evsl h4{margin:0;padding:12px 18px 4px;font:600 13px var(--f-b);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.clu,.cal{animation:none;transition:none}}
 .rgeo{pointer-events:none;white-space:nowrap;transform:translate(-50%,-50%);font:700 11px/1 var(--f-b);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
   text-shadow:0 0 3px var(--surface),0 0 3px var(--surface),0 0 6px var(--surface)}
 .rgeo.ci{transform:translate(-4px,-50%);text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink);font-size:11.5px;display:flex;align-items:center;gap:5px}
@@ -894,6 +900,9 @@ const usdC = v => v == null ? "" : v >= 1e6 ? "$" + (v / 1e6).toFixed(1).replace
 function pintaMapa(){
   if(!MAPA || !CAM_UF) return;
   const m = [0, 1, 2, 3, 4].map(i => cssV("--m" + i)), xs = visiveis(), por = {}; for(const l of xs) por[l.uf] = (por[l.uf] || 0) + 1;
+  // 03/12: leilão do calendário sem lista publicada pesa como 10 lotes na cor do estado (a Flórida não fica pálida) e ganha marcador
+  const evSL = CARREGADO ? eventos(xs).filter(e => !e.n && e.f) : [];
+  for(const e of evSL) por[e.uf] = (por[e.uf] || 0) + 10;
   const z = MAPA.getZoom(), aer = z >= Z_AER;
   if(aer && !CAM_AER) CAM_AER = L_.tileLayer(TILE_AER, {maxZoom: 19, maxNativeZoom: 16, opacity: .95, updateWhenZooming: false, updateWhenIdle: true, keepBuffer: 1, className: "aer"});
   if(CAM_AER){ if(aer && !MAPA.hasLayer(CAM_AER)){ CAM_AER.addTo(MAPA); CAM_AER.bringToBack(); } else if(!aer && MAPA.hasLayer(CAM_AER)) MAPA.removeLayer(CAM_AER); }
@@ -935,7 +944,31 @@ function pintaMapa(){
       mk.addTo(CAM_CLU);
     }
   }
+  if(z < 13) marcaLeiloesSemLista(evSL, b, z);
   contornosMapa(xs, MAPA.getBounds(), z); ruas(z);
+}
+/* 03/12: um marcador por condado (no centro dele) com o nº de leilões do calendário sem lista publicada; de longe, condados vizinhos
+   se juntam (mesma régua dos grupos de lotes). Tocar abre o leilão (cabeçalho com "lista ainda não publicada" e o link oficial). */
+function marcaLeiloesSemLista(evs, b, z){
+  const porF = new Map();
+  for(const e of evs){ let x = porF.get(e.f); if(!x){ const c = centroCo(e.f); if(!c || !b.contains(c)) continue; porF.set(e.f, x = {c, evs: []}); } x.evs.push(e); }
+  const gs = [];
+  for(const x of [...porF.values()].sort((a, c) => c.evs.length - a.evs.length)){
+    const p = MAPA.project(x.c, z), o = gs.find(o => Math.hypot(o.x - p.x, o.y - p.y) < JUNTA * .7);
+    if(o){ const n1 = o.cos.length; o.x = (o.x * n1 + p.x) / (n1 + 1); o.y = (o.y * n1 + p.y) / (n1 + 1); o.cos.push(x); } else gs.push({x: p.x, y: p.y, cos: [x]});
+  }
+  for(const g of gs){
+    const evs = g.cos.flatMap(x => x.evs).sort((a, c) => a.d.localeCompare(c.d)), n = evs.length, tam = n >= 100 ? 40 : n >= 10 ? 32 : 26;
+    const um = g.cos.length === 1, e0 = evs[0];
+    const mk = L_.marker(um ? g.cos[0].c : MAPA.unproject([g.x, g.y], z), {pane: "clu", keyboard: false, riseOnHover: true,
+      icon: L_.divIcon({className: "", iconSize: [0, 0], html: `<div class="cal" style="--t:${tam}px" role="button" aria-label="${n} ${n === 1 ? "leilão" : "leilões"}"><b>${fmtN(n)}</b></div>`})});
+    const datas = evs.slice(0, 4).map(a => `${diaSem(a.d)} ${dataCurta(a.d)} · ${esc(a.t || "Leilão")}`).join("<br>");
+    mk.bindTooltip(um ? `<b data-sem-traducao>${esc(e0.co)}, ${esc(e0.uf)}</b><br>${n} ${n === 1 ? "leilão" : "leilões"} · lista ainda não publicada<br>${datas}${n > 4 ? "<br>…" : ""}`
+      : `<b>${n} leilões em ${g.cos.length} condados</b><br>lista ainda não publicada<br><span style="opacity:.7">Toque para aproximar</span>`, {direction: "top", offset: [0, -tam / 2]});
+    mk.on("click", () => { if(um) return abreLeilao(e0);
+      MAPA.flyToBounds(L_.latLngBounds(g.cos.map(x => x.c)), {padding: [60, 60], maxZoom: Math.max(z + 1.5, 7), duration: REDUZ ? 0 : .7}); });
+    mk.addTo(CAM_CLU);
+  }
 }
 let POLTOK = 0;
 function contornosMapa(xs, b, z){
@@ -973,9 +1006,13 @@ const MES = EN ? ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
 const dataCurta = d => { if(!d) return ""; const [, m, dd] = d.split("-"); return EN ? `${MES[+m - 1]} ${+dd}` : `${dd}/${m}`; };
 const diaSem = d => d ? SEM[new Date(d + "T12:00:00").getDay()] : "";
 const ondeTxt = on => !on ? "" : /online/i.test(on) ? "online" : /presencial|in.?person/i.test(on) ? "presencial" : on;
-function eventos(){
+/* 03/12 (Cris: "preciso que os leilões da Flórida apareçam lá"): leilão do calendário sem lista publicada não some com filtro.
+   Chip de tipo: fica se o tipo do calendário é daquele grupo. Critério BLR ou abertura máxima: fica, marcado "sem análise". */
+const grupoCal = a => { const t = String(a.t || "");
+  return /tax|upset|lien|imposto/i.test(t) || (a.uf === "PA" && /judicial/i.test(t)) ? "imposto" : /foreclos|sheriff|trustee|judicial|execu/i.test(t) ? "execucao" : /land ?bank/i.test(t) ? "terras" : ""; };
+function eventos(xs){
   const m = new Map(), chave = (uf, co, d) => uf + "|" + nCo(co) + "|" + (d || "");
-  for(const l of visiveis()){
+  for(const l of xs || visiveis()){
     if(!l.d || diasAte(l.d) < 0) continue;
     const k = chave(l.uf, l.co, l.d); let e = m.get(k);
     if(!e){ e = {k, uf: l.uf, co: l.co, nco: nCo(l.co), d: l.d, f: fipsDe(l), n: 0, ncrit: 0, abMin: null, tipos: {}, pos: []}; m.set(k, e); }
@@ -983,11 +1020,11 @@ function eventos(){
     const t = (CONTEUDO.tipos[l._t] || CONTEUDO.tipos.nao_informado)[0]; e.tipos[t] = (e.tipos[t] || 0) + 1;
     if(!e.f) e.f = fipsDe(l); if(e.pos.length < 30){ const p = posDe(l); if(p) e.pos.push(p); }
   }
-  const semFiltro = !ESTADO.crit && !ESTADO.grupo && !ESTADO.max;
+  const semAn = !!(ESTADO.crit || ESTADO.max);
   for(const a of DADOS.leiloes || []){
     if(!a.d || diasAte(a.d) < 0 || (ESTADO.uf && a.uf !== ESTADO.uf) || (ESTADO.dias && diasAte(a.d) > ESTADO.dias)) continue;
     const k = chave(a.uf, a.co, a.d); let e = m.get(k);
-    if(!e){ if(!semFiltro) continue; e = {k, uf: a.uf, co: a.co, nco: nCo(a.co), d: a.d, f: a.f ? pad5(a.f) : null, n: 0, ncrit: 0, abMin: null, tipos: {}, pos: []}; m.set(k, e); }
+    if(!e){ if(ESTADO.grupo && grupoCal(a) !== ESTADO.grupo) continue; e = {k, uf: a.uf, co: a.co, nco: nCo(a.co), d: a.d, f: a.f ? pad5(a.f) : null, n: 0, ncrit: 0, abMin: null, tipos: {}, pos: [], semAn}; m.set(k, e); }
     Object.assign(e, {t: a.t, pi: a.pi, on: a.on, g: a.g, gn: a.gn, lk: a.lk, f: e.f || (a.f ? pad5(a.f) : nomeCoIdx() && NOMECO.get(a.uf + "|" + nCo(a.co)))});
   }
   for(const e of m.values()) if(!e.t){ const t = Object.entries(e.tipos).sort((a, b) => b[1] - a[1])[0]; e.t = t ? t[0] : "Leilão"; }
@@ -1003,10 +1040,10 @@ function evLinha(e){
   const n = diasAte(e.d), [, mm, dd] = e.d.split("-"), onde = ondeTxt(e.on);
   return `<button type="button" class="linha ev" data-ev="${esc(e.k)}"><div class="dt${e.n ? "" : " semlista"}"><b>${dd}</b><small>${MES[+mm - 1]} · ${diaSem(e.d)}</small></div>
     <div style="min-width:0"><h3>${esc(e.co)}, ${esc(e.uf)}</h3><div class="sub">${esc(e.t)}${onde ? " · " + esc(onde) : ""}${e.pi ? " · inscrição até " + dataCurta(e.pi) : ""}</div>
-      <div class="tags"><span class="tag ${n != null && n <= 14 ? "breve" : ""}">${n === 0 ? "hoje" : n === 1 ? "amanhã" : `em ${n} dias`}</span>${e.n ? `<span class="tag">${n0(e.n)} ${e.n === 1 ? "lote" : "lotes"}</span>` : `<span class="tag">lista ainda não publicada</span>`}${e.ncrit ? `<span class="tag ok">${n0(e.ncrit)} no critério BLR</span>` : ""}${grTag(e.g)}</div></div>
+      <div class="tags"><span class="tag ${n != null && n <= 14 ? "breve" : ""}">${n === 0 ? "hoje" : n === 1 ? "amanhã" : `em ${n} dias`}</span>${e.n ? `<span class="tag">${n0(e.n)} ${e.n === 1 ? "lote" : "lotes"}</span>` : `<span class="tag">lista ainda não publicada</span>${e.semAn ? `<span class="tag">sem análise</span>` : ""}`}${e.ncrit ? `<span class="tag ok">${n0(e.ncrit)} no critério BLR</span>` : ""}${grTag(e.g)}</div></div>
     <div class="val">${e.abMin != null ? `<small>a partir de</small><b class="num">${usd(e.abMin)}</b>` : ""}</div></button>`;
 }
-let EV_ULT = [];
+let EV_ULT = [], EV_SL = [], EV_SL_N = 6;
 function eventosNaTela(){
   let ev = eventos(); const z = MAPA ? MAPA.getZoom() : 4;
   if(MAPA && z >= 4.5){ const b = MAPA.getBounds().pad(.05); ev = ev.filter(e => { const p = posEv(e); return p && b.contains(p); }); }
@@ -1055,13 +1092,22 @@ function lista(){
   else if(MAPA && MAPA.getZoom() >= 5){ const b = MAPA.getBounds(); xs = xs.filter(l => { const p = posDe(l); return p && b.contains(p); }); }
   xs.sort((a, b) => (a.d || "9999").localeCompare(b.d || "9999") || CRIT(b) - CRIT(a));
   if(PF){ const fr = new Map(xs.map(l => { const x = encaixe(l); return [l, x && x.de ? x.n / x.de : 0]; })); xs.sort((a, b) => fr.get(b) - fr.get(a)); }   // estável: empate fica por data
-  $("#nLista").textContent = `${n0(xs.length)} ${xs.length === 1 ? "lote" : "lotes"}${E ? "" : MAPA && MAPA.getZoom() >= 5 ? " no mapa visível" : ""}`;
+  // 03/12: de perto, os leilões do calendário sem lista publicada (Flórida) ficam num bloco acima dos lotes, em vez de sumir
+  const evS = EV_SL = !E && MAPA && MAPA.getZoom() >= 4.5 ? eventosNaTela().filter(e => !e.n) : [];
+  $("#nLista").textContent = `${n0(xs.length)} ${xs.length === 1 ? "lote" : "lotes"}${E ? "" : MAPA && MAPA.getZoom() >= 5 ? " no mapa visível" : ""}`
+    + (evS.length ? ` · ${n0(evS.length)} ${evS.length === 1 ? "leilão sem lista" : "leilões sem lista"}` : "");
   const cab = evCab(E);
   if(E && !xs.length){ el.innerHTML = cab + `<div class="vazio">A lista de lotes deste leilão ainda não foi publicada${ESTADO.crit || ESTADO.grupo ? " ou nenhum lote passa nos filtros" : ""}. Confira o edital no link acima.</div>`; ligaEvCab(); return; }
+  const blocoEv = evS.length ? `<div class="evsl" id="evSemLista"><h4>Leilões nesta área (sem lista publicada)</h4>${evS.slice(0, EV_SL_N).map(evLinha).join("")}`
+    + (evS.length > EV_SL_N ? `<button class="mais" type="button" id="maisEv">Mostrar mais ${n0(Math.min(20, evS.length - EV_SL_N))}</button>` : "") + `</div>` : "";
+  const ligaEvS = () => { if(!evS.length) return;
+    el.querySelectorAll("#evSemLista [data-ev]").forEach(b => b.onclick = () => abreLeilao(EV_SL.find(e => e.k === b.dataset.ev)));
+    const me = $("#maisEv"); if(me) me.onclick = () => { EV_SL_N += 20; lista(); }; };
+  if(!xs.length && evS.length){ el.innerHTML = blocoEv; entra(el.querySelectorAll(".linha")); ligaEvS(); return; }
   if(!xs.length){ el.innerHTML = `<div class="vazio">Nenhum leilão com esses filtros nesta área.<br><button class="btn peq" type="button" id="verTodos" style="margin-top:12px">Ver todos os estados</button></div>`;
     $("#verTodos").onclick = () => { Object.assign(ESTADO, {grupo: "", crit: false, uf: "", max: 0, dias: 0}); chips(); if(MAPA) MAPA.setView([38.5, -96.5], 4); else lista(); }; return; }
-  el.innerHTML = cab + (PF ? `<p class="perfilL" style="margin:0 0 8px">Ordem pelos critérios que você escolheu no Para você. Não é recomendação de investimento.</p>` : "") + xs.slice(0, ESTADO.mostrar).map(l => linhaHTML(l, PF)).join("") + (xs.length > ESTADO.mostrar ? `<button class="mais" type="button" id="mais">Mostrar mais ${n0(Math.min(40, xs.length - ESTADO.mostrar))}</button>` : "");
-  ligaEvCab();
+  el.innerHTML = cab + blocoEv + (PF ? `<p class="perfilL" style="margin:0 0 8px">Ordem pelos critérios que você escolheu no Para você. Não é recomendação de investimento.</p>` : "") + xs.slice(0, ESTADO.mostrar).map(l => linhaHTML(l, PF)).join("") + (xs.length > ESTADO.mostrar ? `<button class="mais" type="button" id="mais">Mostrar mais ${n0(Math.min(40, xs.length - ESTADO.mostrar))}</button>` : "");
+  ligaEvCab(); ligaEvS();
   entra(el.querySelectorAll(".linha"));
   minisContorno(xs.slice(0, ESTADO.mostrar));
   const m = $("#mais"); if(m) m.onclick = () => { ESTADO.mostrar += 40; lista(); };
