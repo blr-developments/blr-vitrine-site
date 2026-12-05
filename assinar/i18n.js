@@ -121,6 +121,8 @@
     "não (Judicial Sale da PA entrega livre e desimpedido)": "no (a PA Judicial Sale conveys free and clear)", "caem com o leilão (Judicial Sale da PA entrega livre e desimpedido)": "wiped out by the sale (a PA Judicial Sale conveys free and clear)",
     "Land O Lakes": "Land O Lakes", "Distraint (Mobile Home Sem Terreno)": "Distraint (mobile home without land)",
     "A lista de lotes deste leilão ainda não foi publicada": "The lot list for this auction has not been published yet",
+    "Imposto atrasado (#)": "Tax sales (#)", "Execução de hipoteca (#)": "Foreclosure (#)", "Banco ou governo (#)": "Bank or government (#)", "Banco de terras (#)": "Land bank (#)", "Outros (#)": "Other (#)",
+    "Nenhum leilão com data neste mês.": "No dated auctions this month.", "Nenhum leilão com data neste dia.": "No auctions on this day.", "Nenhum leilão com data neste mês neste estado.": "No dated auctions in this state this month.", "Nenhum leilão com data neste mês deste tipo.": "No auctions of this type this month.", "Nenhum leilão com data neste mês neste estado deste tipo.": "No auctions of this type in this state this month.",
     "sem leilão no calendário": "no auction on the calendar", "no critério BLR": "meet BLR criteria", "lote": "lot", "lotes": "lots", "# lote": "# lot", "# lotes": "# lots",
     "# no critério BLR": "# meet BLR criteria", "# leilões": "# auctions", "# leilões · # lotes": "# auctions · # lots", "leilões": "auctions", "leilão": "auction", "Leilão": "Auction",
     "dívidas continuam": "debts survive", "caem com o leilão": "wiped out by the sale", "depende": "it depends", "dívidas continuam com o comprador": "debts stay with the buyer",

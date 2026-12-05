@@ -1016,7 +1016,7 @@ function eventos(xs){
     if(!l.d || diasAte(l.d) < 0) continue;
     const k = chave(l.uf, l.co, l.d); let e = m.get(k);
     if(!e){ e = {k, uf: l.uf, co: l.co, nco: nCo(l.co), d: l.d, f: fipsDe(l), n: 0, ncrit: 0, abMin: null, tipos: {}, pos: []}; m.set(k, e); }
-    e.n++; if(CRIT(l)) e.ncrit++; if(l.ab && (e.abMin == null || l.ab < e.abMin)) e.abMin = l.ab;
+    e.n++; e.gs = e.gs || {}; e.gs[l._g] = (e.gs[l._g] || 0) + 1; if(CRIT(l)) e.ncrit++; if(l.ab && (e.abMin == null || l.ab < e.abMin)) e.abMin = l.ab;
     const t = (CONTEUDO.tipos[l._t] || CONTEUDO.tipos.nao_informado)[0]; e.tipos[t] = (e.tipos[t] || 0) + 1;
     if(!e.f) e.f = fipsDe(l); if(e.pos.length < 30){ const p = posDe(l); if(p) e.pos.push(p); }
   }
@@ -1028,6 +1028,8 @@ function eventos(xs){
     Object.assign(e, {t: a.t, pi: a.pi, on: a.on, g: a.g, gn: a.gn, lk: a.lk, f: e.f || (a.f ? pad5(a.f) : nomeCoIdx() && NOMECO.get(a.uf + "|" + nCo(a.co)))});
   }
   for(const e of m.values()) if(!e.t){ const t = Object.entries(e.tipos).sort((a, b) => b[1] - a[1])[0]; e.t = t ? t[0] : "Leilão"; }
+  // 05/12: grupo do leilão (o mesmo dos chips do Explorar): pela maioria dos lotes; sem lote, pelo tipo do calendário
+  for(const e of m.values()){ const g = e.gs && Object.entries(e.gs).sort((a, b) => b[1] - a[1])[0]; e.g = g ? g[0] : grupoCal(e) || "outros"; }
   return [...m.values()].sort((a, b) => a.d.localeCompare(b.d) || b.n - a.n);
 }
 function posEv(e){
@@ -1394,11 +1396,11 @@ function ligaBusca(){
 
 /* ---------- 20/11 (Cris: "a agenda dos leilões aparecer em algum lugar do novo"): aba Agenda, com o mês em calendário e a lista dos
    leilões do dia ou da semana. Tocar num leilão abre o mapa no condado com os lotes dele (o mesmo da lista do Explorar). */
-const AG = {uf: "", mes: null, dia: null, so: false};
+const AG = {uf: "", mes: null, dia: null, so: false, g: ""};   // 05/12 (Cris): g = tipo de leilão na Agenda
 let PEND_EV = null;
 function agenda(){
   if(!CARREGADO){ $("#app").innerHTML = `<section class="pag"><h1>Agenda dos leilões</h1><div class="carr">Carregando os leilões…</div></section>`; return; }
-  let ev = eventos(); if(AG.uf) ev = ev.filter(e => e.uf === AG.uf); if(AG.so) ev = ev.filter(e => e.n > 0);
+  let ev = eventos(); const evTodos = ev; if(AG.uf) ev = ev.filter(e => e.uf === AG.uf); if(AG.g) ev = ev.filter(e => e.g === AG.g); if(AG.so) ev = ev.filter(e => e.n > 0);
   const hoje = new Date(HOJE + "T12:00:00");
   if(!AG.mes) AG.mes = HOJE.slice(0, 7);
   const [a, mm] = AG.mes.split("-").map(Number), ini = new Date(a, mm - 1, 1, 12), dias = new Date(a, mm, 0, 12).getDate();
@@ -1417,13 +1419,15 @@ function agenda(){
       html += `<div class="agsem">Semana de ${dataCurta(s)} a ${dataCurta(iso(fimS))}</div>`; } html += evLinha(e); }
   $("#app").innerHTML = `<section class="pag"><h1>Agenda dos leilões</h1><p class="sub">Todos os leilões com data, dos editais e do calendário dos condados. Toque num leilão para ver os lotes dele no mapa.</p>
     <div class="agfil"><label>Estado <select id="agUf"><option value="">Todos</option>${ufs.map(u => `<option value="${u}" ${AG.uf === u ? "selected" : ""}>${esc(DADOS.estados_nome[u] || u)}</option>`).join("")}</select></label>
+      <label>Tipo de leilão <select id="agG"><option value="">Todos os tipos</option>${CONTEUDO.grupos.map(g => ({...g, q: evTodos.filter(e => e.g === g.id && (!AG.uf || e.uf === AG.uf)).length})).filter(g => g.q || AG.g === g.id).map(g => `<option value="${g.id}" ${AG.g === g.id ? "selected" : ""}>${esc(g.nome)} (${n0(g.q)})</option>`).join("")}</select></label>
       <label class="troca"><input type="checkbox" id="agSo" ${AG.so ? "checked" : ""}> Só leilões com lotes publicados</label></div>
     <div class="agwrap"><div class="painel agcal"><header><button type="button" class="pill ic" id="agAnt" aria-label="Mês anterior" ${mesAnt < HOJE.slice(0, 7) ? "disabled" : ""}>‹</button><h2>${MES[mm - 1]} de ${a}</h2><button type="button" class="pill ic" id="agProx" aria-label="Próximo mês">›</button></header>
       <div class="agsemn">${SEM.map(s => `<span>${s}</span>`).join("")}</div><div class="aggrid">${cel}</div>
       <p class="agleg"><span class="agd tem mini"><small>3</small></span> leilões no dia · toque no dia para ver só ele</p></div>
     <div class="painel"><header><h2>${AG.dia ? `${diaSem(AG.dia)} ${dataCurta(AG.dia)}` : "Próximos leilões"}</h2><small>${n0(lst.length)} ${lst.length === 1 ? "leilão" : "leilões"}${AG.dia ? ` · <button type="button" class="lnk" id="agTodos">ver todos</button>` : ""}</small></header>
-      <div class="lista">${html || `<div class="vazio">Nenhum leilão com data${AG.dia ? " neste dia" : " neste mês"}${AG.uf ? " neste estado" : ""}.</div>`}${lst.length > corte.length ? `<div class="vazio">Mais ${n0(lst.length - corte.length)} leilões: escolha um estado ou um dia.</div>` : ""}</div></div></div></section>`;
+      <div class="lista">${html || `<div class="vazio">Nenhum leilão com data${AG.dia ? " neste dia" : " neste mês"}${AG.uf ? " neste estado" : ""}${AG.g ? " deste tipo" : ""}.</div>`}${lst.length > corte.length ? `<div class="vazio">Mais ${n0(lst.length - corte.length)} leilões: escolha um estado ou um dia.</div>` : ""}</div></div></div></section>`;
   $("#agUf").onchange = e => { AG.uf = e.target.value; AG.dia = null; agenda(); };
+  $("#agG").onchange = e => { AG.g = e.target.value; AG.dia = null; evento("agenda_tipo", undefined); agenda(); };
   $("#agSo").onchange = e => { AG.so = e.target.checked; agenda(); };
   $("#agAnt").onclick = () => { AG.mes = mesAnt; AG.dia = null; agenda(); };
   $("#agProx").onclick = () => { AG.mes = mesProx; AG.dia = null; agenda(); };
