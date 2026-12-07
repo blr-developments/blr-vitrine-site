@@ -207,6 +207,12 @@ a.aviso:hover{background:var(--sunk)}
 .agfil select{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);margin-left:6px}
 .agwrap{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:var(--s4);align-items:start}
 @media (max-width:820px){.agwrap{grid-template-columns:1fr}}
+/* 07/12 (Cris): assinar a agenda no Google Agenda/Apple/Outlook (.ics gerado por vitrine_agenda_ics.py) */
+.agics{padding:var(--s3) var(--s4);margin-bottom:var(--s4)}.agics summary{cursor:pointer;list-style-position:outside;margin-left:18px}.agics h2{display:inline;font-size:16px;margin:0}.agics[open] summary{margin-bottom:4px}.agics p{margin:0 0 var(--s3);color:var(--muted);font-size:14px}
+.agics .agfil{margin-bottom:var(--s3)}.agics .acoes{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center}
+.agics .url{display:flex;gap:6px;align-items:center;flex:1 1 260px;min-width:0;font-size:13px;color:var(--muted)}
+.agics .url input{flex:1;min-width:0;font:13px ui-monospace,monospace;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--sunk);color:var(--ink)}
+@media (max-width:520px){.agics .url{flex-wrap:wrap}.agics .url>span{flex-basis:100%}}
 .agcal header h2{font-size:17px}
 .agsemn,.aggrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:0 12px}
 .agsemn{padding-top:10px;font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;text-align:center}
@@ -379,6 +385,9 @@ main#app{min-height:100vh}   /* 27/11: sem isto a faixa de parceiros e o rodapé
 .umenu a:hover,.umenu button:hover{background:var(--sunk)}
 .umenu .sair{color:var(--bad)}
 .tag.sd{background:var(--sunk);color:var(--muted)}
+/* 07/12 (Cris): lote acompanhado que veio do edital de jornal pode ter sido resgatado/cancelado sem aviso: cor própria */
+.linha.resg{background:var(--amber-soft);box-shadow:inset 4px 0 0 var(--amber)}.tag.resg{background:var(--amber-soft);color:var(--amber-ink,#8A5512);font-weight:600}
+.resgAviso{background:var(--amber-soft);border-left:4px solid var(--amber);border-radius:10px;padding:10px 12px;margin-top:var(--s3);font-size:14px}
 .parc{border-top:1px solid var(--line);background:var(--surface);padding-block:var(--s5)}
 .parc .wrap{display:grid;gap:var(--s3)}
 .parc header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
@@ -537,7 +546,12 @@ function tipoId(l){ const tp = String(l.tp || "").toLowerCase(), md = String(l.m
   if(md === "governo") return "governo_federal"; if(!tp && l.uf === "FL") return "tax_deed"; return "nao_informado"; }
 const grupoDe = l => (CONTEUDO.grupos.find(g => g.ids.includes(l._t)) || CONTEUDO.grupos[CONTEUDO.grupos.length - 1]).id;
 const HIST = l => !!l.h, LIST = l => l.et === "listado", CRIT = l => l.et === "final";
-const SEMDADO = l => LIST(l) && (!!l.li || (l.desc == null && !(l.ab && l.jv)));
+// 07/12 (Cris: "consegue fazer aparecer o ARV estimado sem o valor de abertura?"): lote com data de leilão e ARV estimado (aq) não é
+// "só listado", mesmo sem abertura no edital (FL pelos jornais, xerife de NJ/IN/PA): entra na lista do leilão com o selo "ARV estimado"
+const SEMDADO = l => LIST(l) && (!!l.li || (l.desc == null && !(l.ab && l.jv) && !(l.aq != null && l.d)));
+const SEMAB = l => !l.ab && l.aq != null && !!l.d;
+// 07/12 (Cris): lista tirada do edital de jornal (FL): o resgate ou cancelamento não é publicado, o lote segue até a data da venda
+const RESG = l => /aviso legal/i.test(l.fo || "") && !HIST(l) && diasAte(l.d) != null && diasAte(l.d) >= 0;
 const chavePriv = l => (l.uf + "_" + l.co).replace(/ /g, "_").replace(/\./g, "").replace(/'/g, "");
 const prem = l => (PREM[l.uf] || {})[l.i] || null;
 const priv = l => (PRIV[chavePriv(l)] || {})[l.i] || null;
@@ -611,7 +625,7 @@ function pintaXP(){
 
 /* ---------- navegação por hash ---------- */
 function nav(){
-  const h = (location.hash || "#explorar").slice(1), base = h.startsWith("lote-") ? "explorar" : h.startsWith("assinar-") ? "planos" : h;
+  const h = (location.hash || "#explorar").slice(1), base = h.startsWith("lote-") || h.startsWith("leilao-") ? "explorar" : h.startsWith("assinar-") ? "planos" : h;
   const nav_n = CARREGADO ? nAvisos() : 0, bdg = id => id === "meus-lotes" && nav_n ? `<b class="badge" aria-label="${nav_n} ${nav_n === 1 ? "aviso novo" : "avisos novos"}">${nav_n > 99 ? "99+" : nav_n}</b>` : "";
   const item = ([id, nome]) => `<a href="#${id}" ${base === id ? 'aria-current="page"' : ""}>${nome}${bdg(id)}</a>`;
   $("#nav").innerHTML = CONTEUDO.nav.map(item).join("");
@@ -621,6 +635,8 @@ function nav(){
 let MAPA = null;
 function rota(){
   const {h, base} = nav();
+  // 07/12: link de um leilão (#leilao-<uf|condado|data>, o mesmo e.k de eventos()), usado nos calendários .ics da Agenda
+  if(h.startsWith("leilao-")){ try{ PEND_EV = decodeURIComponent(h.slice(7)); }catch(e){ PEND_EV = null; } try{ history.replaceState(null, "", location.pathname + location.search + "#explorar"); }catch(e){} }
   const troca = () => {
     if(base === "explorar"){ if(!$("#explorarPag")) explorar(); else { lista(); abrePendente(); } }
     else { MAPA = null; if(MAPA_IO){ MAPA_IO.disconnect(); MAPA_IO = null; } const f = {"meus-lotes": meusLotes, agenda, aprender, planos, progresso}[base] || explorar; f(); window.scrollTo(0, 0); }
@@ -1029,7 +1045,7 @@ function eventos(xs){
   }
   for(const e of m.values()) if(!e.t){ const t = Object.entries(e.tipos).sort((a, b) => b[1] - a[1])[0]; e.t = t ? t[0] : "Leilão"; }
   // 05/12: grupo do leilão (o mesmo dos chips do Explorar): pela maioria dos lotes; sem lote, pelo tipo do calendário
-  for(const e of m.values()){ const g = e.gs && Object.entries(e.gs).sort((a, b) => b[1] - a[1])[0]; e.g = g ? g[0] : grupoCal(e) || "outros"; }
+  for(const e of m.values()){ const g = e.gs && Object.entries(e.gs).sort((a, b) => b[1] - a[1])[0]; e.gp = g ? g[0] : grupoCal(e) || "outros"; }   // 07/12: gp (grupo) separado de g (gravame), que o grTag lê
   return [...m.values()].sort((a, b) => a.d.localeCompare(b.d) || b.n - a.n);
 }
 function posEv(e){
@@ -1131,11 +1147,12 @@ function formaSVG(l){ const p = ASSIN && prem(l), s = p && p.shp, pol = ASSIN &&
 function linhaHTML(l, pf){
   const t = teto(l), n = diasAte(l.d), ti = CONTEUDO.tipos[l._t] || CONTEUDO.tipos.nao_informado;
   const crit = CRIT(l) ? `<span class="tag ok">no critério BLR</span>` : SEMDADO(l) ? `<span class="tag sd">sem valores ainda</span>` : "";
-  const acima = t != null && l.ab > t ? `<span class="tag acima">acima do teto</span>` : "";
-  return `<a class="linha" href="#lote-${l.i}"><div class="mini${ASSIN && polDe(l) ? " foto" : ""}">${formaSVG(l)}</div>
+  const acima = t != null && l.ab > t ? `<span class="tag acima">acima do teto</span>` : SEMAB(l) ? `<span class="tag">ARV estimado · sem abertura</span>` : "";
+  const rg = RESG(l) && seguindo(l.i);
+  return `<a class="linha${rg ? " resg" : ""}" href="#lote-${l.i}"><div class="mini${ASSIN && polDe(l) ? " foto" : ""}">${formaSVG(l)}</div>
     <div style="min-width:0"><h3>${esc(titulo(l))}</h3><div class="sub">${esc((l.ci || l.co) + ", " + l.uf)} · ${esc(ti[0])}</div>
-      <div class="tags"><span class="tag ${n != null && n <= 14 ? "breve" : ""}">${esc(quando(l))}</span>${crit}${acima}${pf ? (x => x && x.de ? `<span class="tag perf">combina ${x.n}/${x.de}</span>` : "")(encaixe(l)) : ""}</div></div>
-    <div class="val"><small>abertura</small><b class="num">${usd(l.ab)}</b><div class="teto">${t != null ? (t > 0 ? "teto " + usd(t) : "não fecha") : CRIT(l) ? "teto no Pro" : ""}</div></div></a>`;
+      <div class="tags"><span class="tag ${n != null && n <= 14 ? "breve" : ""}">${esc(quando(l))}</span>${rg ? `<span class="tag resg">pode ter sido resgatado</span>` : ""}${crit}${acima}${pf ? (x => x && x.de ? `<span class="tag perf">combina ${x.n}/${x.de}</span>` : "")(encaixe(l)) : ""}</div></div>
+    <div class="val"><small>abertura</small><b class="num">${SEMAB(l) ? "não publicada" : usd(l.ab)}</b><div class="teto">${t != null ? (t > 0 ? "teto " + usd(t) : "não fecha") : CRIT(l) ? "teto no Pro" : ""}</div></div></a>`;
 }
 
 /* ---------- encaixe com o perfil (28/11) ----------
@@ -1223,12 +1240,12 @@ function abreFicha(id){
   $("#ficha").innerHTML = `<header><div><h2>${esc(titulo(l))}</h2><small>${esc(lugar(l))}</small></div><button class="pill ic x" type="button" id="fichaX" aria-label="Fechar">✕</button></header>
     <div class="corpo">
       <div class="k4">
-        <div class="k"><small>Abertura</small><b class="num" id="kAb">${usd(l.ab)}</b><div class="tr">${esc(quando(l))}</div></div>
+        <div class="k"><small>Abertura</small><b class="num" id="kAb">${SEMAB(l) ? "não publicada" : usd(l.ab)}</b><div class="tr">${SEMAB(l) ? `<span>o edital não traz o lance de abertura</span> · <span>${esc(quando(l))}</span>` : esc(quando(l))}</div></div>
         <div class="k amber"><small>Teto de lance BLR</small><b class="num" id="kT">${t != null ? (t > 0 ? usd(t) : "não fecha") : "🔒 Pro"}</b><div class="tr">${CRIT(l) ? "no critério BLR" : "fora do critério"}</div></div>
         <div class="k"><small>ARV (valor depois da reforma)</small><b class="num" id="kA">${arv ? usd(arv) : ASSIN ? "—" : "🔒 Pro"}</b><div class="tr">${jv ? "cadastro " + usd(jv) : ""}</div></div>
         ${ASSIN ? `<div class="k"><small>Folga até o teto</small><b class="num">${folga != null ? usd(folga) : "—"}</b><div class="barra"><i id="kBar"></i></div></div>`
           : `<div class="k"><small>Abertura sobre o cadastro</small><b class="num">${l.desc != null ? "−" + l.desc + "%" : "—"}</b><div class="tr">quanto menor a abertura, maior o desconto</div></div>`}
-      </div>${perfilFicha(l)}${trava}
+      </div>${perfilFicha(l)}${trava}${RESG(l) ? `<div class="resgAviso">Lista tirada do edital publicado no jornal. O lote pode ter sido resgatado ou cancelado antes do leilão, e isso não é publicado: confira no leilão antes de se preparar para dar lance.</div>` : ""}
       <div class="bloco contLote${ASSIN && pol ? " midia" : ""}"><h3>Contorno do lote</h3>${!ASSIN ? `<p>O contorno, o endereço e o Street View deste lote ficam no Pro.</p>`
         : pol ? capaAerea(pos ? pos[0] : pol[0][0], pos ? pos[1] : pol[0][1], pol) : `<div class="contorno">${cont}</div>`}
         ${ASSIN && pos ? `<p style="margin-top:10px"><a href="${pv && pv.sv ? `https://www.google.com/maps/@?api=1&map_action=pano&pano=${encodeURIComponent(pv.sv.p)}&heading=${pv.sv.h}` : `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${pos[0]},${pos[1]}`}" target="_blank" rel="noopener">Abrir o Street View ↗</a> · <a href="https://www.google.com/maps/search/?api=1&query=${pos[0]},${pos[1]}" target="_blank" rel="noopener">Ver no mapa ↗</a></p>` : ""}</div>
@@ -1245,7 +1262,7 @@ function abreFicha(id){
     </div>`;
   $("#ficha").classList.add("on"); $("#veu").classList.add("on"); $("#ficha").scrollTop = 0;
   if(t != null){ conta($("#kT"), t > 0 ? t : 0, v => t > 0 ? usd(v) : "não fecha"); evento("teto_calculado", l.i); }
-  conta($("#kAb"), l.ab || 0, usd);
+  if(!SEMAB(l)) conta($("#kAb"), l.ab || 0, usd);
   if(folga != null) requestAnimationFrame(() => { $("#kBar").style.width = Math.max(0, Math.min(100, folga / Math.max(1, t) * 100)) + "%"; });
   $("#fichaX").onclick = () => history.back();
   $("#btSeg").onclick = () => { segue(l.i); $("#btSeg").textContent = seguindo(l.i) ? "Acompanhando ✓" : "Acompanhar"; if(seguindo(l.i)) evento("lote_acompanhado", l.i); };
@@ -1396,11 +1413,29 @@ function ligaBusca(){
 
 /* ---------- 20/11 (Cris: "a agenda dos leilões aparecer em algum lugar do novo"): aba Agenda, com o mês em calendário e a lista dos
    leilões do dia ou da semana. Tocar num leilão abre o mapa no condado com os lotes dele (o mesmo da lista do Explorar). */
-const AG = {uf: "", mes: null, dia: null, so: false, g: ""};   // 05/12 (Cris): g = tipo de leilão na Agenda
+const AG = {uf: "", mes: null, dia: null, so: false, g: "", h: 30, cr: false, ab: null};   // 05/12 (Cris): g = tipo de leilão na Agenda · 07/12: h, cr = assinatura .ics
+/* 07/12 (Cris): calendário para assinar. Arquivos em /agenda/<horizonte>-<grupo|todos>-<criterio|todos>.ics (inglês em /agenda/en/),
+   gerados todo dia por vitrine_agenda_ics.py com a mesma conta de eventos() (país inteiro, sem filtro de estado). */
+function agIcs(){
+  const host = /^https:/.test(location.protocol) && !/github\.io$/.test(location.hostname) ? location.host : "www.blrdevelopment.com";
+  const arq = `agenda/${EN ? "en/" : ""}${AG.h}-${AG.g || "todos"}-${AG.cr ? "criterio" : "todos"}.ics`;
+  return {http: `https://${host}/${arq}`, google: "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(`webcal://${host}/${arq}`)};
+}
+function agIcsHTML(evTodos){
+  const u = agIcs(), g = CONTEUDO.grupos.find(x => x.id === AG.g), q = evTodos.filter(e => diasAte(e.d) <= AG.h && (!AG.g || e.gp === AG.g) && (!AG.cr || e.ncrit > 0)).length;
+  const aberto = AG.ab != null ? AG.ab : matchMedia("(min-width: 821px)").matches;   // no celular começa fechado (não empurra o calendário)
+  return `<details class="painel agics" id="agIcs" ${aberto ? "open" : ""}><summary><h2>Assinar no Google Agenda</h2></summary><p>Os leilões entram na sua agenda e ela se atualiza sozinha todo dia.</p>
+    <div class="agfil"><label>Próximos <select id="agH">${[15, 30, 60].map(h => `<option value="${h}" ${AG.h === h ? "selected" : ""}>${h} dias</option>`).join("")}</select></label>
+      <span>Tipo de leilão: <b>${esc(g ? g.nome : "Todos os tipos")}</b></span>
+      <label class="troca"><input type="checkbox" id="agCr" ${AG.cr ? "checked" : ""}> Só leilões com lote no critério BLR</label></div>
+    <div class="acoes"><a class="btn pri" id="agGoo" href="${esc(u.google)}" target="_blank" rel="noopener">Adicionar ao Google Agenda</a>
+      <span class="url"><span>Apple, Outlook e outros:</span><input id="agUrl" readonly value="${esc(u.http)}" aria-label="Endereço do calendário"><button type="button" class="btn peq" id="agCopia">Copiar</button></span></div>
+    <p style="margin:var(--s2) 0 0"><small>${n0(q)} ${q === 1 ? "leilão" : "leilões"} neste calendário hoje, em todos os estados</small></p></details>`;
+}
 let PEND_EV = null;
 function agenda(){
   if(!CARREGADO){ $("#app").innerHTML = `<section class="pag"><h1>Agenda dos leilões</h1><div class="carr">Carregando os leilões…</div></section>`; return; }
-  let ev = eventos(); const evTodos = ev; if(AG.uf) ev = ev.filter(e => e.uf === AG.uf); if(AG.g) ev = ev.filter(e => e.g === AG.g); if(AG.so) ev = ev.filter(e => e.n > 0);
+  let ev = eventos(); const evTodos = ev; if(AG.uf) ev = ev.filter(e => e.uf === AG.uf); if(AG.g) ev = ev.filter(e => e.gp === AG.g); if(AG.so) ev = ev.filter(e => e.n > 0);
   const hoje = new Date(HOJE + "T12:00:00");
   if(!AG.mes) AG.mes = HOJE.slice(0, 7);
   const [a, mm] = AG.mes.split("-").map(Number), ini = new Date(a, mm - 1, 1, 12), dias = new Date(a, mm, 0, 12).getDate();
@@ -1419,8 +1454,9 @@ function agenda(){
       html += `<div class="agsem">Semana de ${dataCurta(s)} a ${dataCurta(iso(fimS))}</div>`; } html += evLinha(e); }
   $("#app").innerHTML = `<section class="pag"><h1>Agenda dos leilões</h1><p class="sub">Todos os leilões com data, dos editais e do calendário dos condados. Toque num leilão para ver os lotes dele no mapa.</p>
     <div class="agfil"><label>Estado <select id="agUf"><option value="">Todos</option>${ufs.map(u => `<option value="${u}" ${AG.uf === u ? "selected" : ""}>${esc(DADOS.estados_nome[u] || u)}</option>`).join("")}</select></label>
-      <label>Tipo de leilão <select id="agG"><option value="">Todos os tipos</option>${CONTEUDO.grupos.map(g => ({...g, q: evTodos.filter(e => e.g === g.id && (!AG.uf || e.uf === AG.uf)).length})).filter(g => g.q || AG.g === g.id).map(g => `<option value="${g.id}" ${AG.g === g.id ? "selected" : ""}>${esc(g.nome)} (${n0(g.q)})</option>`).join("")}</select></label>
+      <label>Tipo de leilão <select id="agG"><option value="">Todos os tipos</option>${CONTEUDO.grupos.map(g => ({...g, q: evTodos.filter(e => e.gp === g.id && (!AG.uf || e.uf === AG.uf)).length})).filter(g => g.q || AG.g === g.id).map(g => `<option value="${g.id}" ${AG.g === g.id ? "selected" : ""}>${esc(g.nome)} (${n0(g.q)})</option>`).join("")}</select></label>
       <label class="troca"><input type="checkbox" id="agSo" ${AG.so ? "checked" : ""}> Só leilões com lotes publicados</label></div>
+    ${agIcsHTML(evTodos)}
     <div class="agwrap"><div class="painel agcal"><header><button type="button" class="pill ic" id="agAnt" aria-label="Mês anterior" ${mesAnt < HOJE.slice(0, 7) ? "disabled" : ""}>‹</button><h2>${MES[mm - 1]} de ${a}</h2><button type="button" class="pill ic" id="agProx" aria-label="Próximo mês">›</button></header>
       <div class="agsemn">${SEM.map(s => `<span>${s}</span>`).join("")}</div><div class="aggrid">${cel}</div>
       <p class="agleg"><span class="agd tem mini"><small>3</small></span> leilões no dia · toque no dia para ver só ele</p></div>
@@ -1429,6 +1465,14 @@ function agenda(){
   $("#agUf").onchange = e => { AG.uf = e.target.value; AG.dia = null; agenda(); };
   $("#agG").onchange = e => { AG.g = e.target.value; AG.dia = null; evento("agenda_tipo", undefined); agenda(); };
   $("#agSo").onchange = e => { AG.so = e.target.checked; agenda(); };
+  $("#agH").onchange = e => { AG.h = +e.target.value; agenda(); };
+  $("#agCr").onchange = e => { AG.cr = e.target.checked; agenda(); };
+  $("#agIcs").ontoggle = e => { AG.ab = e.target.open; };
+  $("#agGoo").onclick = () => evento("agenda_assinar", undefined);
+  $("#agUrl").onfocus = e => e.target.select();
+  $("#agCopia").onclick = async () => { const i = $("#agUrl"), b = $("#agCopia"); let ok = false;
+    try{ await navigator.clipboard.writeText(i.value); ok = true; }catch(e){ i.select(); try{ ok = document.execCommand("copy"); }catch(x){} }
+    if(ok){ b.textContent = "Copiado"; evento("agenda_assinar", undefined); setTimeout(() => { if(b.isConnected) b.textContent = "Copiar"; }, 2000); } };
   $("#agAnt").onclick = () => { AG.mes = mesAnt; AG.dia = null; agenda(); };
   $("#agProx").onclick = () => { AG.mes = mesProx; AG.dia = null; agenda(); };
   if($("#agTodos")) $("#agTodos").onclick = () => { AG.dia = null; agenda(); };

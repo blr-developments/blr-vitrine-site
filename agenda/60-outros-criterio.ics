@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BLR Developments//Agenda de leiloes//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leilões BLR · 60 dias · Outros · critério BLR
+X-WR-CALDESC:Leilões de imóveis nos EUA com data marcada\, da Vitrine BLR
+  (www.blrdevelopment.com). Atualizado todo dia.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+END:VCALENDAR

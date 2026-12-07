@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BLR Developments//Agenda de leiloes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLR Auctions · 30 days · Other · BLR criteria
+X-WR-CALDESC:US real estate auctions with a set date\, from BLR Vitrine (ww
+ w.blrdevelopment.com). Updated daily.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+END:VCALENDAR

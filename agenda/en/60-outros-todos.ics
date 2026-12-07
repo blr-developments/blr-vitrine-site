@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BLR Developments//Agenda de leiloes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLR Auctions · 60 days · Other
+X-WR-CALDESC:US real estate auctions with a set date\, from BLR Vitrine (ww
+ w.blrdevelopment.com). Updated daily.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:blr-wa-whatcom-20261208@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Auction Whatcom\, WA · Distraint (Mobile Home Sem Terreno) · 4 lo
+ ts
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Distrain
+ t (Mobile Home Sem Terreno)\nGroup: Other\nWhere: bid4assets.com\nPublishe
+ d lots: 4\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
+ leilao-WA%7Cwhatcom%7C2026-12-08\n\nData from official county notices and 
+ calendars. Date\, place and list may change: always confirm on the officia
+ l site.
+LOCATION:Whatcom County\, WA · bid4assets.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-WA%7Cwhatcom%7C2026-12-0
+ 8
+CATEGORIES:Other
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

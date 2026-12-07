@@ -1,0 +1,577 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BLR Developments//Agenda de leiloes//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leilões BLR · 60 dias · Execução de hipoteca · critério
+  BLR
+X-WR-CALDESC:Leilões de imóveis nos EUA com data marcada\, da Vitrine BLR
+  (www.blrdevelopment.com). Atualizado todo dia.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:blr-pa-allegheny-20261207@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Leilão Allegheny\, PA · Sheriff sale · 211 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: virtual (videoconfer
+ ência)\, xerife de Allegheny\nLotes publicados: 211 · 126 no critério B
+ LR\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-PA%7Callegh
+ eny%7C2026-12-07\n\nDados dos editais e calendários oficiais dos condados
+ . Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Allegheny County\, PA · virtual (videoconferência)\, xerife de A
+ llegheny
+URL:https://www.blrdevelopment.com/#leilao-PA%7Callegheny%7C2026-12-07
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-monmouth-20261207@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Leilão Monmouth\, NJ · Sheriff sale · 34 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 34 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2026-12-07\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Monmouth County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2026-12-07
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-wells-20261209@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Leilão Wells\, IN · Sheriff sale · 3 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: presencial\nLotes pu
+ blicados: 3 · 1 no critério BLR\nVer na Vitrine BLR: https://www.blrdeve
+ lopment.com/#leilao-IN%7Cwells%7C2026-12-09\n\nDados dos editais e calend
+ ários oficiais dos condados. Data\, local e lista podem mudar: confirme s
+ empre no site oficial.
+LOCATION:Wells County\, IN · presencial
+URL:https://www.blrdevelopment.com/#leilao-IN%7Cwells%7C2026-12-09
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-essex-20261215@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Leilão Essex\, NJ · Sheriff sale · 107 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 107 · 7 no critério BLR\nVer na Vitrine BLR: https
+ ://www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2026-12-15\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Essex County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2026-12-15
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-passaic-20261215@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Leilão Passaic\, NJ · Sheriff sale · 19 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 19 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2026-12-15\n\nDados dos ed
+ itais e calendários oficiais dos condados. Data\, local e lista podem mud
+ ar: confirme sempre no site oficial.
+LOCATION:Passaic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2026-12-15
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-cumberland-20261216@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Leilão Cumberland\, NJ · Sheriff sale · 39 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 39 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Ccumberland%7C2026-12-16\n\nDados dos
+  editais e calendários oficiais dos condados. Data\, local e lista podem 
+ mudar: confirme sempre no site oficial.
+LOCATION:Cumberland County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Ccumberland%7C2026-12-16
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-union-20261216@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Leilão Union\, NJ · Sheriff sale · 38 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 38 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2026-12-16\n\nDados dos edit
+ ais e calendários oficiais dos condados. Data\, local e lista podem mudar
+ : confirme sempre no site oficial.
+LOCATION:Union County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2026-12-16
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-bergen-20261218@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 38 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 38 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2026-12-18\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Bergen County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2026-12-18
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 34 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: online\nLotes public
+ ados: 34 · 1 no critério BLR\nVer na Vitrine BLR: https://www.blrdevelop
+ ment.com/#leilao-OH%7Ccuyahoga%7C2026-12-21\n\nDados dos editais e calend
+ ários oficiais dos condados. Data\, local e lista podem mudar: confirme s
+ empre no site oficial.
+LOCATION:Cuyahoga County\, OH · online
+URL:https://www.blrdevelopment.com/#leilao-OH%7Ccuyahoga%7C2026-12-21
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-pa-allegheny-20270104@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Leilão Allegheny\, PA · Sheriff sale · 45 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: virtual (videoconfer
+ ência)\, xerife de Allegheny\nLotes publicados: 45 · 27 no critério BLR
+ \nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-PA%7Calleghen
+ y%7C2027-01-04\n\nDados dos editais e calendários oficiais dos condados. 
+ Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Allegheny County\, PA · virtual (videoconferência)\, xerife de A
+ llegheny
+URL:https://www.blrdevelopment.com/#leilao-PA%7Callegheny%7C2027-01-04
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-essex-20270105@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Leilão Essex\, NJ · Sheriff sale · 72 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 72 · 7 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2027-01-05\n\nDados dos edit
+ ais e calendários oficiais dos condados. Data\, local e lista podem mudar
+ : confirme sempre no site oficial.
+LOCATION:Essex County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2027-01-05
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-camden-20270106@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Leilão Camden\, NJ · Sheriff sale · 185 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 185 · 5 no critério BLR\nVer na Vitrine BLR: https
+ ://www.blrdevelopment.com/#leilao-NJ%7Ccamden%7C2027-01-06\n\nDados dos ed
+ itais e calendários oficiais dos condados. Data\, local e lista podem mud
+ ar: confirme sempre no site oficial.
+LOCATION:Camden County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Ccamden%7C2027-01-06
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-middlesex-20270106@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Leilão Middlesex\, NJ · Sheriff sale · 96 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 96 · 5 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cmiddlesex%7C2027-01-06\n\nDados dos 
+ editais e calendários oficiais dos condados. Data\, local e lista podem m
+ udar: confirme sempre no site oficial.
+LOCATION:Middlesex County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cmiddlesex%7C2027-01-06
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-gloucester-20270106@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Leilão Gloucester\, NJ · Sheriff sale · 71 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 71 · 3 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-01-06\n\nDados dos
+  editais e calendários oficiais dos condados. Data\, local e lista podem 
+ mudar: confirme sempre no site oficial.
+LOCATION:Gloucester County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-01-06
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-union-20270106@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Leilão Union\, NJ · Sheriff sale · 23 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 23 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2027-01-06\n\nDados dos edit
+ ais e calendários oficiais dos condados. Data\, local e lista podem mudar
+ : confirme sempre no site oficial.
+LOCATION:Union County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2027-01-06
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-morris-20270107@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Leilão Morris\, NJ · Sheriff sale · 55 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 55 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cmorris%7C2027-01-07\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Morris County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cmorris%7C2027-01-07
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-hudson-20270107@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Leilão Hudson\, NJ · Sheriff sale · 41 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 41 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Chudson%7C2027-01-07\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Hudson County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Chudson%7C2027-01-07
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-atlantic-20270107@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Leilão Atlantic\, NJ · Sheriff sale · 25 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 25 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Catlantic%7C2027-01-07\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Atlantic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Catlantic%7C2027-01-07
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-bergen-20270108@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 94 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 94 · 3 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2027-01-08\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Bergen County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2027-01-08
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-monmouth-20270111@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Leilão Monmouth\, NJ · Sheriff sale · 72 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 72 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2027-01-11\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Monmouth County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2027-01-11
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-hunterdon-20270113@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Leilão Hunterdon\, NJ · Sheriff sale · 9 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 9 · 1 no critério BLR\nVer na Vitrine BLR: https:/
+ /www.blrdevelopment.com/#leilao-NJ%7Chunterdon%7C2027-01-13\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Hunterdon County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Chunterdon%7C2027-01-13
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-atlantic-20270114@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Leilão Atlantic\, NJ · Sheriff sale · 24 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 24 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Catlantic%7C2027-01-14\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Atlantic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Catlantic%7C2027-01-14
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-passaic-20270119@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Leilão Passaic\, NJ · Sheriff sale · 14 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 14 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2027-01-19\n\nDados dos ed
+ itais e calendários oficiais dos condados. Data\, local e lista podem mud
+ ar: confirme sempre no site oficial.
+LOCATION:Passaic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2027-01-19
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-camden-20270120@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Leilão Camden\, NJ · Sheriff sale · 60 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 60 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Ccamden%7C2027-01-20\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Camden County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Ccamden%7C2027-01-20
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-gloucester-20270120@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Leilão Gloucester\, NJ · Sheriff sale · 29 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 29 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-01-20\n\nDados dos
+  editais e calendários oficiais dos condados. Data\, local e lista podem 
+ mudar: confirme sempre no site oficial.
+LOCATION:Gloucester County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-01-20
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-capemay-20270120@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Leilão Cape May\, NJ · Sheriff sale · 14 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 14 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Ccapemay%7C2027-01-20\n\nDados dos ed
+ itais e calendários oficiais dos condados. Data\, local e lista podem mud
+ ar: confirme sempre no site oficial.
+LOCATION:Cape May County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Ccapemay%7C2027-01-20
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-hudson-20270121@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Leilão Hudson\, NJ · Sheriff sale · 13 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 13 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Chudson%7C2027-01-21\n\nDados dos edi
+ tais e calendários oficiais dos condados. Data\, local e lista podem muda
+ r: confirme sempre no site oficial.
+LOCATION:Hudson County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Chudson%7C2027-01-21
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-passaic-20270126@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Leilão Passaic\, NJ · Sheriff sale · 11 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 11 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2027-01-26\n\nDados dos ed
+ itais e calendários oficiais dos condados. Data\, local e lista podem mud
+ ar: confirme sempre no site oficial.
+LOCATION:Passaic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cpassaic%7C2027-01-26
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-pa-allegheny-20270201@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Leilão Allegheny\, PA · Sheriff sale · 32 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: virtual (videoconfer
+ ência)\, xerife de Allegheny\nLotes publicados: 32 · 25 no critério BLR
+ \nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-PA%7Calleghen
+ y%7C2027-02-01\n\nDados dos editais e calendários oficiais dos condados. 
+ Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Allegheny County\, PA · virtual (videoconferência)\, xerife de A
+ llegheny
+URL:https://www.blrdevelopment.com/#leilao-PA%7Callegheny%7C2027-02-01
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-gloucester-20270203@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Leilão Gloucester\, NJ · Sheriff sale · 25 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 25 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-02-03\n\nDados dos
+  editais e calendários oficiais dos condados. Data\, local e lista podem 
+ mudar: confirme sempre no site oficial.
+LOCATION:Gloucester County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cgloucester%7C2027-02-03
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-union-20270203@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Leilão Union\, NJ · Sheriff sale · 17 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 17 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2027-02-03\n\nDados dos edit
+ ais e calendários oficiais dos condados. Data\, local e lista podem mudar
+ : confirme sempre no site oficial.
+LOCATION:Union County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2027-02-03
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-sussex-20270203@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Leilão Sussex\, NJ · Sheriff sale · 3 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: presencial\nLotes pu
+ blicados: 3 · 1 no critério BLR\nVer na Vitrine BLR: https://www.blrdeve
+ lopment.com/#leilao-NJ%7Csussex%7C2027-02-03\n\nDados dos editais e calend
+ ários oficiais dos condados. Data\, local e lista podem mudar: confirme s
+ empre no site oficial.
+LOCATION:Sussex County\, NJ · presencial
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Csussex%7C2027-02-03
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-bergen-20270205@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 9 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 9 · 1 no critério BLR\nVer na Vitrine BLR: https:/
+ /www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2027-02-05\n\nDados dos edit
+ ais e calendários oficiais dos condados. Data\, local e lista podem mudar
+ : confirme sempre no site oficial.
+LOCATION:Bergen County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2027-02-05
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

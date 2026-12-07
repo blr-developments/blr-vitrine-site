@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BLR Developments//Agenda de leiloes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLR Auctions · 30 days · Bank or government
+X-WR-CALDESC:US real estate auctions with a set date\, from BLR Vitrine (ww
+ w.blrdevelopment.com). Updated daily.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:blr-fl-palmbeach-20261211@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Auction Palm Beach\, FL · Tesouro dos EUA · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tesouro 
+ dos EUA\nGroup: Bank or government\nWhere: Tesouro dos EUA\nPublished lots
+ : 1\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao
+ -FL%7Cpalmbeach%7C2026-12-11\n\nData from official county notices and cale
+ ndars. Date\, place and list may change: always confirm on the official si
+ te.
+LOCATION:Palm Beach County\, FL · Tesouro dos EUA
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpalmbeach%7C2026-12
+ -11
+CATEGORIES:Bank or government
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-tx-grayson-20261217@blrdevelopment.com
+DTSTAMP:20261207T204523Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Auction Grayson\, TX · Tesouro dos EUA · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tesouro 
+ dos EUA\nGroup: Bank or government\nWhere: Tesouro dos EUA\nPublished lots
+ : 1\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao
+ -TX%7Cgrayson%7C2026-12-17\n\nData from official county notices and calend
+ ars. Date\, place and list may change: always confirm on the official site
+ .
+LOCATION:Grayson County\, TX · Tesouro dos EUA
+URL:https://www.blrdevelopment.com/?lang=en#leilao-TX%7Cgrayson%7C2026-12-1
+ 7
+CATEGORIES:Bank or government
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
