@@ -9,22 +9,4 @@ X-WR-CALDESC:Leilões de imóveis nos EUA com data marcada\, da Vitrine BLR
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:blr-wa-whatcom-20261208@blrdevelopment.com
-DTSTAMP:20261207T204523Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Leilão Whatcom\, WA · Distraint (Mobile Home Sem Terreno) · 4 lo
- tes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Distraint (Mobile Home Sem Terreno)\nGrupo: Outros\nOnde: bid4assets.co
- m\nLotes publicados: 4\nVer na Vitrine BLR: https://www.blrdevelopment.com
- /#leilao-WA%7Cwhatcom%7C2026-12-08\n\nDados dos editais e calendários ofi
- ciais dos condados. Data\, local e lista podem mudar: confirme sempre no s
- ite oficial.
-LOCATION:Whatcom County\, WA · bid4assets.com
-URL:https://www.blrdevelopment.com/#leilao-WA%7Cwhatcom%7C2026-12-08
-CATEGORIES:Outros
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
