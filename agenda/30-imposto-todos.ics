@@ -10,198 +10,26 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-lee-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Leilão Lee\, FL · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 07/1
- 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://lee.r
- ealtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/08
- /2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Clee
- %7C2026-12-08\n\nDados dos editais e calendários oficiais dos condados. D
- ata\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Lee County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Clee%7C2026-12-08
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-bucks-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Leilão Bucks\, PA · Judicial
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Judicial\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 13/1
- 1/2026\nlista ainda não publicada\nSite oficial do leilão: https://www.b
- uckscounty.gov/1955/Upset-and-Judicial-Sales\nVer na Vitrine BLR: https://
- www.blrdevelopment.com/#leilao-PA%7Cbucks%7C2026-12-08\n\nDados dos editai
- s e calendários oficiais dos condados. Data\, local e lista podem mudar: 
- confirme sempre no site oficial.
-LOCATION:Bucks County\, PA · online
-URL:https://www.blrdevelopment.com/#leilao-PA%7Cbucks%7C2026-12-08
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-spokane-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Leilão Spokane\, WA · Tax title
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax title\nGrupo: Imposto atrasado\nOnde: Bid4Assets\nlista ainda não 
- publicada\nSite oficial do leilão: https://www.bid4assets.com/taxsales\nV
- er na Vitrine BLR: https://www.blrdevelopment.com/#leilao-WA%7Cspokane%7C2
- 026-12-08\n\nDados dos editais e calendários oficiais dos condados. Data\
- , local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Spokane County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/#leilao-WA%7Cspokane%7C2026-12-08
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-erie-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Leilão Erie\, PA · Judicial · 16 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Judicial\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 29/1
- 1/2026\nLotes publicados: 16\nSite oficial do leilão: https://www.macdona
- ldillig.com/judicial-tax-sale\nVer na Vitrine BLR: https://www.blrdevelopm
- ent.com/#leilao-PA%7Cerie%7C2026-12-09\n\nDados dos editais e calendários
-  oficiais dos condados. Data\, local e lista podem mudar: confirme sempre 
- no site oficial.
-LOCATION:Erie County\, PA · online
-URL:https://www.blrdevelopment.com/#leilao-PA%7Cerie%7C2026-12-09
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-douglas-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Leilão Douglas\, WA · Tax title · 16 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax title\nGrupo: Imposto atrasado\nOnde: Bid4Assets\nLotes publicados:
-  16\nSite oficial do leilão: https://www.bid4assets.com/taxsales\nVer na 
- Vitrine BLR: https://www.blrdevelopment.com/#leilao-WA%7Cdouglas%7C2026-12
- -09\n\nDados dos editais e calendários oficiais dos condados. Data\, loca
- l e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Douglas County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/#leilao-WA%7Cdouglas%7C2026-12-09
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-scotland-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Leilão Scotland\, NC · Tax deed · 10 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
- 10\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cscotla
- nd%7C2026-12-09\n\nDados dos editais e calendários oficiais dos condados.
-  Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Scotland County\, NC · presencial
-URL:https://www.blrdevelopment.com/#leilao-NC%7Cscotland%7C2026-12-09
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-island-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Leilão Island\, WA · Tax title · 1 lote
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax title\nGrupo: Imposto atrasado\nOnde: Bid4Assets\nLotes publicados:
-  1\nSite oficial do leilão: https://www.bid4assets.com/taxsales\nVer na V
- itrine BLR: https://www.blrdevelopment.com/#leilao-WA%7Cisland%7C2026-12-0
- 9\n\nDados dos editais e calendários oficiais dos condados. Data\, local 
- e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Island County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/#leilao-WA%7Cisland%7C2026-12-09
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-hunterdon-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Leilão Hunterdon\, NJ · Tax lien
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax lien\nGrupo: Imposto atrasado\nOnde: Raritan Township Tax Collector
- \nlista ainda não publicada\nVer na Vitrine BLR: https://www.blrdevelopme
- nt.com/#leilao-NJ%7Chunterdon%7C2026-12-09\n\nDados dos editais e calendá
- rios oficiais dos condados. Data\, local e lista podem mudar: confirme sem
- pre no site oficial.
-LOCATION:Hunterdon County\, NJ · Raritan Township Tax Collector
-URL:https://www.blrdevelopment.com/#leilao-NJ%7Chunterdon%7C2026-12-09
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-orange-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Leilão Orange\, FL · Tax deed · 34 lotes
+SUMMARY:Leilão Orange\, FL · Tax deed
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 09/1
- 2/2026\nLotes publicados: 34\nSite oficial do leilão: https://orange.real
- taxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/10/20
- 26\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Corange
- %7C2026-12-10\n\nDados dos editais e calendários oficiais dos condados. D
- ata\, local e lista podem mudar: confirme sempre no site oficial.
+ 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://orang
+ e.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12
+ /10/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7C
+ orange%7C2026-12-10\n\nDados dos editais e calendários oficiais dos conda
+ dos. Data\, local e lista podem mudar: confirme sempre no site oficial.
 LOCATION:Orange County\, FL · online
 URL:https://www.blrdevelopment.com/#leilao-FL%7Corange%7C2026-12-10
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-ct-capitol-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Leilão Capitol\, CT · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nlista ainda não p
- ublicada\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-CT%7C
- capitol%7C2026-12-10\n\nDados dos editais e calendários oficiais dos cond
- ados. Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Capitol County\, CT · presencial
-URL:https://www.blrdevelopment.com/#leilao-CT%7Ccapitol%7C2026-12-10
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ct-lowerconnecticutrivervalley-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Leilão Lower Connecticut River Valley\, CT · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nlista ainda não p
- ublicada\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-CT%7C
- lowerconnecticutrivervalley%7C2026-12-10\n\nDados dos editais e calendári
- os oficiais dos condados. Data\, local e lista podem mudar: confirme sempr
- e no site oficial.
-LOCATION:Lower Connecticut River Valley County\, CT · presencial
-URL:https://www.blrdevelopment.com/#leilao-CT%7Clowerconnecticutrivervalley
- %7C2026-12-10
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-pa-montgomery-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Leilão Montgomery\, PA · Judicial
@@ -219,8 +47,40 @@ CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-mecklenburg-20261211@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Leilão Mecklenburg\, NC · Tax deed · 2 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
+ 2\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cmecklen
+ burg%7C2026-12-11\n\nDados dos editais e calendários oficiais dos condado
+ s. Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Mecklenburg County\, NC · presencial
+URL:https://www.blrdevelopment.com/#leilao-NC%7Cmecklenburg%7C2026-12-11
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ma-norfolk-20261211@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Leilão Norfolk\, MA · Tax deed · 1 lote
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: sullivan\nLotes publicados: 1\
+ nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-MA%7Cnorfolk%7
+ C2026-12-11\n\nDados dos editais e calendários oficiais dos condados. Dat
+ a\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Norfolk County\, MA · sullivan
+URL:https://www.blrdevelopment.com/#leilao-MA%7Cnorfolk%7C2026-12-11
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Leilão Lee\, FL · Tax deed · 5 lotes
@@ -238,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Pinellas\, FL · Tax deed · 44 lotes
@@ -256,13 +116,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Palm Beach\, FL · Tax deed · 26 lotes
+SUMMARY:Leilão Palm Beach\, FL · Tax deed · 15 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nLotes publicados: 26 · 15 no critério BLR\nSite oficial do leil
+ 2/2026\nLotes publicados: 15 · 10 no critério BLR\nSite oficial do leil
  ão: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=P
  REVIEW&AUCTIONDATE=12/16/2026\nVer na Vitrine BLR: https://www.blrdevelopm
  ent.com/#leilao-FL%7Cpalmbeach%7C2026-12-16\n\nDados dos editais e calend
@@ -275,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Clay\, FL · Tax deed
@@ -293,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Leilão Martin\, NC · Tax deed · 4 lotes
@@ -309,7 +169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Leilão Cochise\, AZ · Tax deed · 93 lotes
@@ -327,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Leilão Mississippi\, AR · Tax deed · 1 lote
@@ -343,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes
@@ -361,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Leilão Fulton\, AR · Tax deed · 1 lote
@@ -377,7 +237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Leilão Arkansas\, AR · Tax deed · 1 lote
@@ -393,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Leilão Chowan\, NC · Tax deed
@@ -409,7 +269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270105@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Leilão Lee\, FL · Tax deed · 75 lotes
@@ -426,8 +286,40 @@ CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-beaufort-20270105@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Leilão Beaufort\, NC · Tax deed · 3 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
+ 3\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cbeaufor
+ t%7C2027-01-05\n\nDados dos editais e calendários oficiais dos condados. 
+ Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Beaufort County\, NC · presencial
+URL:https://www.blrdevelopment.com/#leilao-NC%7Cbeaufort%7C2027-01-05
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ar-baxter-20270106@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Leilão Baxter\, AR · Tax deed · 1 lote
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nLotes publicados: 1\nV
+ er na Vitrine BLR: https://www.blrdevelopment.com/#leilao-AR%7Cbaxter%7C20
+ 27-01-06\n\nDados dos editais e calendários oficiais dos condados. Data\,
+  local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Baxter County\, AR · online
+URL:https://www.blrdevelopment.com/#leilao-AR%7Cbaxter%7C2027-01-06
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-orange-20270107@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Orange\, FL · Tax deed · 41 lotes
@@ -445,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-schuylkill-20270107@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Schuylkill\, PA · Tax deed · 37 lotes
@@ -456,6 +348,38 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  dados. Data\, local e lista podem mudar: confirme sempre no site oficial.
 LOCATION:Schuylkill County\, PA · bid4assets.com
 URL:https://www.blrdevelopment.com/#leilao-PA%7Cschuylkill%7C2027-01-07
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ar-cleburne-20270107@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Leilão Cleburne\, AR · Tax deed · 1 lote
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nLotes publicados: 1\nV
+ er na Vitrine BLR: https://www.blrdevelopment.com/#leilao-AR%7Ccleburne%7C
+ 2027-01-07\n\nDados dos editais e calendários oficiais dos condados. Data
+ \, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Cleburne County\, AR · online
+URL:https://www.blrdevelopment.com/#leilao-AR%7Ccleburne%7C2027-01-07
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nc-washington-20270107@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Leilão Washington\, NC · Tax deed · 1 lote
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
+ 1\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cwashing
+ ton%7C2027-01-07\n\nDados dos editais e calendários oficiais dos condados
+ . Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Washington County\, NC · presencial
+URL:https://www.blrdevelopment.com/#leilao-NC%7Cwashington%7C2027-01-07
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT

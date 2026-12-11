@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Palm Beach\, FL · Tax deed · 26 lotes
+SUMMARY:Leilão Palm Beach\, FL · Tax deed · 15 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nLotes publicados: 26 · 15 no critério BLR\nSite oficial do leil
+ 2/2026\nLotes publicados: 15 · 10 no critério BLR\nSite oficial do leil
  ão: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=P
  REVIEW&AUCTIONDATE=12/16/2026\nVer na Vitrine BLR: https://www.blrdevelopm
  ent.com/#leilao-FL%7Cpalmbeach%7C2026-12-16\n\nDados dos editais e calend
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stlucie-20270111@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Leilão Saint Lucie\, FL · Tax deed · 10 lotes
@@ -49,13 +49,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20270113@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Leilão Palm Beach\, FL · Tax deed · 63 lotes
+SUMMARY:Leilão Palm Beach\, FL · Tax deed · 51 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 12/0
- 1/2027\nLotes publicados: 63 · 39 no critério BLR\nSite oficial do leil
+ 1/2027\nLotes publicados: 51 · 33 no critério BLR\nSite oficial do leil
  ão: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=P
  REVIEW&AUCTIONDATE=01/13/2027\nVer na Vitrine BLR: https://www.blrdevelopm
  ent.com/#leilao-FL%7Cpalmbeach%7C2027-01-13\n\nDados dos editais e calend

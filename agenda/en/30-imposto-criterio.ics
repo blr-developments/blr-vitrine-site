@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Palm Beach\, FL · Tax deed · 26 lots
+SUMMARY:Auction Palm Beach\, FL · Tax deed · 15 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 12/15/2026\nPublish
- ed lots: 26 · 15 meet BLR criteria\nOfficial auction site: https://palmbe
+ ed lots: 15 · 10 meet BLR criteria\nOfficial auction site: https://palmbe
  ach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=
  12/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
  #leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices a

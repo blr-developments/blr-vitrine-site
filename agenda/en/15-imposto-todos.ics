@@ -10,203 +10,26 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-lee-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Auction Lee\, FL · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/07/2026\nlot lis
- t not published yet\nOfficial auction site: https://lee.realtaxdeed.com/in
- dex.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/08/2026\nSee it on 
- BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Clee%7C202
- 6-12-08\n\nData from official county notices and calendars. Date\, place a
- nd list may change: always confirm on the official site.
-LOCATION:Lee County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Clee%7C2026-12-08
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-bucks-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Auction Bucks\, PA · Judicial
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Judicial
- \nGroup: Tax sales\nWhere: online\nRegistration until: 11/13/2026\nlot lis
- t not published yet\nOfficial auction site: https://www.buckscounty.gov/19
- 55/Upset-and-Judicial-Sales\nSee it on BLR Vitrine: https://www.blrdevelop
- ment.com/?lang=en#leilao-PA%7Cbucks%7C2026-12-08\n\nData from official cou
- nty notices and calendars. Date\, place and list may change: always confir
- m on the official site.
-LOCATION:Bucks County\, PA · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cbucks%7C2026-12-08
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-spokane-20261208@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Auction Spokane\, WA · Tax title
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax titl
- e\nGroup: Tax sales\nWhere: Bid4Assets\nlot list not published yet\nOffici
- al auction site: https://www.bid4assets.com/taxsales\nSee it on BLR Vitrin
- e: https://www.blrdevelopment.com/?lang=en#leilao-WA%7Cspokane%7C2026-12-0
- 8\n\nData from official county notices and calendars. Date\, place and lis
- t may change: always confirm on the official site.
-LOCATION:Spokane County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/?lang=en#leilao-WA%7Cspokane%7C2026-12-0
- 8
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-erie-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Auction Erie\, PA · Judicial · 16 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Judicial
- \nGroup: Tax sales\nWhere: online\nRegistration until: 11/29/2026\nPublish
- ed lots: 16\nOfficial auction site: https://www.macdonaldillig.com/judicia
- l-tax-sale\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
- #leilao-PA%7Cerie%7C2026-12-09\n\nData from official county notices and ca
- lendars. Date\, place and list may change: always confirm on the official 
- site.
-LOCATION:Erie County\, PA · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cerie%7C2026-12-09
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-douglas-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Auction Douglas\, WA · Tax title · 16 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax titl
- e\nGroup: Tax sales\nWhere: Bid4Assets\nPublished lots: 16\nOfficial aucti
- on site: https://www.bid4assets.com/taxsales\nSee it on BLR Vitrine: https
- ://www.blrdevelopment.com/?lang=en#leilao-WA%7Cdouglas%7C2026-12-09\n\nDat
- a from official county notices and calendars. Date\, place and list may ch
- ange: always confirm on the official site.
-LOCATION:Douglas County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/?lang=en#leilao-WA%7Cdouglas%7C2026-12-0
- 9
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-scotland-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Auction Scotland\, NC · Tax deed · 10 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: in person\nPublished lots: 10\nSee it on BLR Vi
- trine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cscotland%7C2026
- -12-09\n\nData from official county notices and calendars. Date\, place an
- d list may change: always confirm on the official site.
-LOCATION:Scotland County\, NC · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cscotland%7C2026-12-
- 09
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wa-island-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Auction Island\, WA · Tax title · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax titl
- e\nGroup: Tax sales\nWhere: Bid4Assets\nPublished lots: 1\nOfficial auctio
- n site: https://www.bid4assets.com/taxsales\nSee it on BLR Vitrine: https:
- //www.blrdevelopment.com/?lang=en#leilao-WA%7Cisland%7C2026-12-09\n\nData 
- from official county notices and calendars. Date\, place and list may chan
- ge: always confirm on the official site.
-LOCATION:Island County\, WA · Bid4Assets
-URL:https://www.blrdevelopment.com/?lang=en#leilao-WA%7Cisland%7C2026-12-09
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-hunterdon-20261209@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Auction Hunterdon\, NJ · Tax lien
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax lien
- \nGroup: Tax sales\nWhere: Raritan Township Tax Collector\nlot list not pu
- blished yet\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=e
- n#leilao-NJ%7Chunterdon%7C2026-12-09\n\nData from official county notices 
- and calendars. Date\, place and list may change: always confirm on the off
- icial site.
-LOCATION:Hunterdon County\, NJ · Raritan Township Tax Collector
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Chunterdon%7C2026-12
- -09
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-orange-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Auction Orange\, FL · Tax deed · 34 lots
+SUMMARY:Auction Orange\, FL · Tax deed
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/09/2026\nPublish
- ed lots: 34\nOfficial auction site: https://orange.realtaxdeed.com/index.c
- fm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/10/2026\nSee it on BLR V
- itrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-
- 12-10\n\nData from official county notices and calendars. Date\, place and
-  list may change: always confirm on the official site.
+ \nGroup: Tax sales\nWhere: online\nRegistration until: 12/09/2026\nlot lis
+ t not published yet\nOfficial auction site: https://orange.realtaxdeed.com
+ /index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/10/2026\nSee it 
+ on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange
+ %7C2026-12-10\n\nData from official county notices and calendars. Date\, p
+ lace and list may change: always confirm on the official site.
 LOCATION:Orange County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-10
 CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-ct-capitol-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Auction Capitol\, CT · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: in person\nlot list not published yet\nSee it o
- n BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-CT%7Ccapitol
- %7C2026-12-10\n\nData from official county notices and calendars. Date\, p
- lace and list may change: always confirm on the official site.
-LOCATION:Capitol County\, CT · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-CT%7Ccapitol%7C2026-12-1
- 0
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ct-lowerconnecticutrivervalley-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Auction Lower Connecticut River Valley\, CT · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: in person\nlot list not published yet\nSee it o
- n BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-CT%7Clowerco
- nnecticutrivervalley%7C2026-12-10\n\nData from official county notices and
-  calendars. Date\, place and list may change: always confirm on the offici
- al site.
-LOCATION:Lower Connecticut River Valley County\, CT · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-CT%7Clowerconnecticutriv
- ervalley%7C2026-12-10
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-pa-montgomery-20261210@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Auction Montgomery\, PA · Judicial
@@ -224,8 +47,42 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-mecklenburg-20261211@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Auction Mecklenburg\, NC · Tax deed · 2 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 2\nSee it on BLR Vit
+ rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C20
+ 26-12-11\n\nData from official county notices and calendars. Date\, place 
+ and list may change: always confirm on the official site.
+LOCATION:Mecklenburg County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C2026-
+ 12-11
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ma-norfolk-20261211@blrdevelopment.com
+DTSTAMP:20261211T021806Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Auction Norfolk\, MA · Tax deed · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: sullivan\nPublished lots: 1\nSee it on BLR Vitr
+ ine: https://www.blrdevelopment.com/?lang=en#leilao-MA%7Cnorfolk%7C2026-12
+ -11\n\nData from official county notices and calendars. Date\, place and l
+ ist may change: always confirm on the official site.
+LOCATION:Norfolk County\, MA · sullivan
+URL:https://www.blrdevelopment.com/?lang=en#leilao-MA%7Cnorfolk%7C2026-12-1
+ 1
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Auction Lee\, FL · Tax deed · 5 lots
@@ -243,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Pinellas\, FL · Tax deed · 44 lots
@@ -262,13 +119,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Palm Beach\, FL · Tax deed · 26 lots
+SUMMARY:Auction Palm Beach\, FL · Tax deed · 15 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 12/15/2026\nPublish
- ed lots: 26 · 15 meet BLR criteria\nOfficial auction site: https://palmbe
+ ed lots: 15 · 10 meet BLR criteria\nOfficial auction site: https://palmbe
  ach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=
  12/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
  #leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices a
@@ -282,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Clay\, FL · Tax deed
@@ -300,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Auction Martin\, NC · Tax deed · 4 lots
@@ -316,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Auction Cochise\, AZ · Tax deed · 93 lots
@@ -335,7 +192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Auction Mississippi\, AR · Tax deed · 1 lot
@@ -352,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261209T015336Z
+DTSTAMP:20261211T021806Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Manatee\, FL · Tax deed · 18 lots
