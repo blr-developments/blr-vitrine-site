@@ -10,77 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-orange-20261210@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Leilão Orange\, FL · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 09/1
- 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://orang
- e.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12
- /10/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7C
- orange%7C2026-12-10\n\nDados dos editais e calendários oficiais dos conda
- dos. Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Corange%7C2026-12-10
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-montgomery-20261210@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Leilão Montgomery\, PA · Judicial
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Judicial\nGrupo: Imposto atrasado\nOnde: Judicial continuada + Upset co
- ntinuado\nInscrição até: 30/11/2026\nlista ainda não publicada\nSite o
- ficial do leilão: https://www.montgomerycountypa.gov/departments/tax-clai
- m-bureau\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-PA%7C
- montgomery%7C2026-12-10\n\nDados dos editais e calendários oficiais dos c
- ondados. Data\, local e lista podem mudar: confirme sempre no site oficial
- .
-LOCATION:Montgomery County\, PA · Judicial continuada + Upset continuado
-URL:https://www.blrdevelopment.com/#leilao-PA%7Cmontgomery%7C2026-12-10
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-mecklenburg-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Leilão Mecklenburg\, NC · Tax deed · 2 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
- 2\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cmecklen
- burg%7C2026-12-11\n\nDados dos editais e calendários oficiais dos condado
- s. Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Mecklenburg County\, NC · presencial
-URL:https://www.blrdevelopment.com/#leilao-NC%7Cmecklenburg%7C2026-12-11
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ma-norfolk-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Leilão Norfolk\, MA · Tax deed · 1 lote
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: sullivan\nLotes publicados: 1\
- nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-MA%7Cnorfolk%7
- C2026-12-11\n\nDados dos editais e calendários oficiais dos condados. Dat
- a\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Norfolk County\, MA · sullivan
-URL:https://www.blrdevelopment.com/#leilao-MA%7Cnorfolk%7C2026-12-11
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Leilão Lee\, FL · Tax deed · 5 lotes
@@ -98,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Pinellas\, FL · Tax deed · 44 lotes
@@ -116,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Palm Beach\, FL · Tax deed · 15 lotes
@@ -135,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Clay\, FL · Tax deed
@@ -153,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Leilão Martin\, NC · Tax deed · 4 lotes
@@ -169,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Leilão Cochise\, AZ · Tax deed · 93 lotes
@@ -187,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Leilão Mississippi\, AR · Tax deed · 1 lote
@@ -203,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes

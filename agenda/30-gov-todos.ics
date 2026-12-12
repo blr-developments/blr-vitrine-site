@@ -10,25 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-palmbeach-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Leilão Palm Beach\, FL · Tesouro dos EUA · 1 lote
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tesouro dos EUA\nGrupo: Banco ou governo\nOnde: Tesouro dos EUA\nLotes 
- publicados: 1\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-
- FL%7Cpalmbeach%7C2026-12-11\n\nDados dos editais e calendários oficiais d
- os condados. Data\, local e lista podem mudar: confirme sempre no site ofi
- cial.
-LOCATION:Palm Beach County\, FL · Tesouro dos EUA
-URL:https://www.blrdevelopment.com/#leilao-FL%7Cpalmbeach%7C2026-12-11
-CATEGORIES:Banco ou governo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-tx-grayson-20261217@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Leilão Grayson\, TX · Tesouro dos EUA · 1 lote

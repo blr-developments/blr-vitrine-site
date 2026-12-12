@@ -10,26 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-palmbeach-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Auction Palm Beach\, FL · Tesouro dos EUA · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tesouro 
- dos EUA\nGroup: Bank or government\nWhere: Tesouro dos EUA\nPublished lots
- : 1\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao
- -FL%7Cpalmbeach%7C2026-12-11\n\nData from official county notices and cale
- ndars. Date\, place and list may change: always confirm on the official si
- te.
-LOCATION:Palm Beach County\, FL · Tesouro dos EUA
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpalmbeach%7C2026-12
- -11
-CATEGORIES:Bank or government
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-tx-grayson-20261217@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Auction Grayson\, TX · Tesouro dos EUA · 1 lot
@@ -47,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-osceola-20270115@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Osceola\, FL · Tesouro dos EUA · 1 lot

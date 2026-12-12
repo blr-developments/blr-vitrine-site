@@ -10,79 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-orange-20261210@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Auction Orange\, FL · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/09/2026\nlot lis
- t not published yet\nOfficial auction site: https://orange.realtaxdeed.com
- /index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/10/2026\nSee it 
- on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange
- %7C2026-12-10\n\nData from official county notices and calendars. Date\, p
- lace and list may change: always confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-10
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-pa-montgomery-20261210@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Auction Montgomery\, PA · Judicial
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Judicial
- \nGroup: Tax sales\nWhere: Judicial continuada + Upset continuado\nRegistr
- ation until: 11/30/2026\nlot list not published yet\nOfficial auction site
- : https://www.montgomerycountypa.gov/departments/tax-claim-bureau\nSee it 
- on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cmontgo
- mery%7C2026-12-10\n\nData from official county notices and calendars. Date
- \, place and list may change: always confirm on the official site.
-LOCATION:Montgomery County\, PA · Judicial continuada + Upset continuado
-URL:https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cmontgomery%7C2026-1
- 2-10
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-mecklenburg-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Auction Mecklenburg\, NC · Tax deed · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: in person\nPublished lots: 2\nSee it on BLR Vit
- rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C20
- 26-12-11\n\nData from official county notices and calendars. Date\, place 
- and list may change: always confirm on the official site.
-LOCATION:Mecklenburg County\, NC · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C2026-
- 12-11
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ma-norfolk-20261211@blrdevelopment.com
-DTSTAMP:20261211T021806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Auction Norfolk\, MA · Tax deed · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: sullivan\nPublished lots: 1\nSee it on BLR Vitr
- ine: https://www.blrdevelopment.com/?lang=en#leilao-MA%7Cnorfolk%7C2026-12
- -11\n\nData from official county notices and calendars. Date\, place and l
- ist may change: always confirm on the official site.
-LOCATION:Norfolk County\, MA · sullivan
-URL:https://www.blrdevelopment.com/?lang=en#leilao-MA%7Cnorfolk%7C2026-12-1
- 1
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Auction Lee\, FL · Tax deed · 5 lots
@@ -100,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Pinellas\, FL · Tax deed · 44 lots
@@ -119,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Palm Beach\, FL · Tax deed · 15 lots
@@ -139,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Clay\, FL · Tax deed
@@ -157,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Auction Martin\, NC · Tax deed · 4 lots
@@ -173,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Auction Cochise\, AZ · Tax deed · 93 lots
@@ -192,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Auction Mississippi\, AR · Tax deed · 1 lot
@@ -209,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Manatee\, FL · Tax deed · 18 lots
@@ -228,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -244,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot
@@ -261,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Chowan\, NC · Tax deed
@@ -277,7 +206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270105@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Lee\, FL · Tax deed · 75 lots
@@ -295,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-beaufort-20270105@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Beaufort\, NC · Tax deed · 3 lots
@@ -312,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270106@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Baxter\, AR · Tax deed · 1 lot
@@ -328,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270107@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Orange\, FL · Tax deed · 41 lots
@@ -346,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-schuylkill-20270107@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Schuylkill\, PA · Tax deed · 37 lots
@@ -363,7 +292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-cleburne-20270107@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Cleburne\, AR · Tax deed · 1 lot
@@ -380,7 +309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-washington-20270107@blrdevelopment.com
-DTSTAMP:20261211T021806Z
+DTSTAMP:20261212T004836Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Washington\, NC · Tax deed · 1 lot
