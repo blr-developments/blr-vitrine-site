@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-nj-salem-20261214@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Leilão Salem\, NJ · Sheriff sale · 15 lotes
@@ -28,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20261215@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Leilão Essex\, NJ · Sheriff sale · 83 lotes
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-cumberland-20261216@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Cumberland\, NJ · Sheriff sale · 33 lotes
@@ -62,13 +62,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-union-20261216@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Union\, NJ · Sheriff sale · 25 lotes
+SUMMARY:Leilão Union\, NJ · Sheriff sale · 24 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
- om\nLotes publicados: 25 · 2 no critério BLR\nVer na Vitrine BLR: https:
+ om\nLotes publicados: 24 · 2 no critério BLR\nVer na Vitrine BLR: https:
  //www.blrdevelopment.com/#leilao-NJ%7Cunion%7C2026-12-16\n\nDados dos edit
  ais e calendários oficiais dos condados. Data\, local e lista podem mudar
  : confirme sempre no site oficial.
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Palm Beach\, FL · Tax deed · 15 lotes
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-bergen-20261218@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 34 lotes
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 34 lotes
@@ -132,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 28 lotes
@@ -149,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-allegheny-20270104@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Leilão Allegheny\, PA · Sheriff sale · 349 lotes
@@ -167,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270105@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Leilão Essex\, NJ · Sheriff sale · 77 lotes
@@ -184,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-camden-20270106@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Leilão Camden\, NJ · Sheriff sale · 177 lotes
@@ -201,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-middlesex-20270106@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Leilão Middlesex\, NJ · Sheriff sale · 94 lotes
@@ -218,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-gloucester-20270106@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Leilão Gloucester\, NJ · Sheriff sale · 71 lotes
@@ -235,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-union-20270106@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Leilão Union\, NJ · Sheriff sale · 52 lotes
@@ -252,7 +252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-capemay-20270106@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Leilão Cape May\, NJ · Sheriff sale · 22 lotes
@@ -269,7 +269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-burlington-20270107@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Burlington\, NJ · Sheriff sale · 60 lotes
@@ -286,7 +286,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-morris-20270107@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Morris\, NJ · Sheriff sale · 51 lotes
@@ -303,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-hudson-20270107@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Hudson\, NJ · Sheriff sale · 49 lotes
@@ -320,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-atlantic-20270107@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Leilão Atlantic\, NJ · Sheriff sale · 22 lotes
@@ -337,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-bergen-20270108@blrdevelopment.com
-DTSTAMP:20261212T004836Z
+DTSTAMP:20261213T011922Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 97 lotes
@@ -350,6 +350,42 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
 LOCATION:Bergen County\, NJ · salesweb.civilview.com
 URL:https://www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2027-01-08
 CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-monmouth-20270111@blrdevelopment.com
+DTSTAMP:20261213T011922Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Leilão Monmouth\, NJ · Sheriff sale · 78 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
+ om\nLotes publicados: 78 · 4 no critério BLR\nVer na Vitrine BLR: https:
+ //www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2027-01-11\n\nDados dos e
+ ditais e calendários oficiais dos condados. Data\, local e lista podem mu
+ dar: confirme sempre no site oficial.
+LOCATION:Monmouth County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/#leilao-NJ%7Cmonmouth%7C2027-01-11
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-stlucie-20270111@blrdevelopment.com
+DTSTAMP:20261213T011922Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Leilão Saint Lucie\, FL · Tax deed · 10 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 10/0
+ 1/2027\nLotes publicados: 10 · 5 no critério BLR\nSite oficial do leilã
+ o: https://stlucie.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PRE
+ VIEW&AUCTIONDATE=01/11/2027\nVer na Vitrine BLR: https://www.blrdevelopmen
+ t.com/#leilao-FL%7Cstlucie%7C2027-01-11\n\nDados dos editais e calendário
+ s oficiais dos condados. Data\, local e lista podem mudar: confirme sempre
+  no site oficial.
+LOCATION:Saint Lucie County\, FL · online
+URL:https://www.blrdevelopment.com/#leilao-FL%7Cstlucie%7C2027-01-11
+CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
