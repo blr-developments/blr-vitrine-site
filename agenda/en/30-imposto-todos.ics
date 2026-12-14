@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Auction Lee\, FL · Tax deed · 5 lots
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Pinellas\, FL · Tax deed · 44 lots
@@ -48,18 +48,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Palm Beach\, FL · Tax deed · 15 lots
+SUMMARY:Auction Palm Beach\, FL · Tax deed · 11 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 12/15/2026\nPublish
- ed lots: 15 · 10 meet BLR criteria\nOfficial auction site: https://palmbe
- ach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=
- 12/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
- #leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices a
- nd calendars. Date\, place and list may change: always confirm on the offi
- cial site.
+ ed lots: 11 · 8 meet BLR criteria\nOfficial auction site: https://palmbea
+ ch.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=1
+ 2/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
+ leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices an
+ d calendars. Date\, place and list may change: always confirm on the offic
+ ial site.
 LOCATION:Palm Beach County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpalmbeach%7C2026-12
  -16
@@ -68,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Auction Clay\, FL · Tax deed
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Auction Martin\, NC · Tax deed · 4 lots
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Auction Cochise\, AZ · Tax deed · 93 lots
@@ -121,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Auction Mississippi\, AR · Tax deed · 1 lot
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Manatee\, FL · Tax deed · 18 lots
@@ -157,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -173,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Chowan\, NC · Tax deed
@@ -206,7 +206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270105@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Lee\, FL · Tax deed · 75 lots
@@ -224,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-beaufort-20270105@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Beaufort\, NC · Tax deed · 3 lots
@@ -241,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Baxter\, AR · Tax deed · 1 lot
@@ -257,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Orange\, FL · Tax deed · 41 lots
@@ -275,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-schuylkill-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Schuylkill\, PA · Tax deed · 37 lots
@@ -291,8 +291,25 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-guilford-20270107@blrdevelopment.com
+DTSTAMP:20261214T045523Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Guilford\, NC · Tax deed · 6 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 6\nSee it on BLR Vit
+ rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cguilford%7C2027-
+ 01-07\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Guilford County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cguilford%7C2027-01-
+ 07
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-ar-cleburne-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Cleburne\, AR · Tax deed · 1 lot
@@ -309,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-washington-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Washington\, NC · Tax deed · 1 lot
@@ -325,8 +342,25 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-forsyth-20270108@blrdevelopment.com
+DTSTAMP:20261214T045523Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Auction Forsyth\, NC · Tax deed · 11 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 11\nSee it on BLR Vi
+ trine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cforsyth%7C2027-
+ 01-08\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Forsyth County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cforsyth%7C2027-01-0
+ 8
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-wa-thurston-20270111@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Thurston\, WA · Tax deed · 58 lots
@@ -343,18 +377,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stlucie-20270111@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Auction Saint Lucie\, FL · Tax deed · 10 lots
+SUMMARY:Auction Saint Lucie\, FL · Tax deed · 8 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 01/10/2027\nPublish
- ed lots: 10 · 5 meet BLR criteria\nOfficial auction site: https://stlucie
- .realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=0
- 1/11/2027\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
- leilao-FL%7Cstlucie%7C2027-01-11\n\nData from official county notices and 
- calendars. Date\, place and list may change: always confirm on the officia
- l site.
+ ed lots: 8 · 5 meet BLR criteria\nOfficial auction site: https://stlucie.
+ realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01
+ /11/2027\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#l
+ eilao-FL%7Cstlucie%7C2027-01-11\n\nData from official county notices and c
+ alendars. Date\, place and list may change: always confirm on the official
+  site.
 LOCATION:Saint Lucie County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cstlucie%7C2027-01-1
  1
@@ -363,7 +397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270112@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Lee\, FL · Tax deed · 51 lots
@@ -381,7 +415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-flagler-20270112@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Flagler\, FL · Tax deed

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Leilão Lee\, FL · Tax deed · 5 lotes
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Pinellas\, FL · Tax deed · 44 lotes
@@ -47,18 +47,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Palm Beach\, FL · Tax deed · 15 lotes
+SUMMARY:Leilão Palm Beach\, FL · Tax deed · 11 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nLotes publicados: 15 · 10 no critério BLR\nSite oficial do leil
- ão: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=P
- REVIEW&AUCTIONDATE=12/16/2026\nVer na Vitrine BLR: https://www.blrdevelopm
- ent.com/#leilao-FL%7Cpalmbeach%7C2026-12-16\n\nDados dos editais e calend
- ários oficiais dos condados. Data\, local e lista podem mudar: confirme s
- empre no site oficial.
+ 2/2026\nLotes publicados: 11 · 8 no critério BLR\nSite oficial do leilã
+ o: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PRE
+ VIEW&AUCTIONDATE=12/16/2026\nVer na Vitrine BLR: https://www.blrdevelopmen
+ t.com/#leilao-FL%7Cpalmbeach%7C2026-12-16\n\nDados dos editais e calendár
+ ios oficiais dos condados. Data\, local e lista podem mudar: confirme semp
+ re no site oficial.
 LOCATION:Palm Beach County\, FL · online
 URL:https://www.blrdevelopment.com/#leilao-FL%7Cpalmbeach%7C2026-12-16
 CATEGORIES:Imposto atrasado
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Clay\, FL · Tax deed
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Leilão Martin\, NC · Tax deed · 4 lotes
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Leilão Cochise\, AZ · Tax deed · 93 lotes
@@ -118,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Leilão Mississippi\, AR · Tax deed · 1 lote
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes
@@ -152,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Leilão Fulton\, AR · Tax deed · 1 lote

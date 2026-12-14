@@ -11,18 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Palm Beach\, FL · Tax deed · 15 lots
+SUMMARY:Auction Palm Beach\, FL · Tax deed · 11 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 12/15/2026\nPublish
- ed lots: 15 · 10 meet BLR criteria\nOfficial auction site: https://palmbe
- ach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=
- 12/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
- #leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices a
- nd calendars. Date\, place and list may change: always confirm on the offi
- cial site.
+ ed lots: 11 · 8 meet BLR criteria\nOfficial auction site: https://palmbea
+ ch.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=1
+ 2/16/2026\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
+ leilao-FL%7Cpalmbeach%7C2026-12-16\n\nData from official county notices an
+ d calendars. Date\, place and list may change: always confirm on the offic
+ ial site.
 LOCATION:Palm Beach County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpalmbeach%7C2026-12
  -16
@@ -31,18 +31,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stlucie-20270111@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Auction Saint Lucie\, FL · Tax deed · 10 lots
+SUMMARY:Auction Saint Lucie\, FL · Tax deed · 8 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 01/10/2027\nPublish
- ed lots: 10 · 5 meet BLR criteria\nOfficial auction site: https://stlucie
- .realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=0
- 1/11/2027\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
- leilao-FL%7Cstlucie%7C2027-01-11\n\nData from official county notices and 
- calendars. Date\, place and list may change: always confirm on the officia
- l site.
+ ed lots: 8 · 5 meet BLR criteria\nOfficial auction site: https://stlucie.
+ realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01
+ /11/2027\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#l
+ eilao-FL%7Cstlucie%7C2027-01-11\n\nData from official county notices and c
+ alendars. Date\, place and list may change: always confirm on the official
+  site.
 LOCATION:Saint Lucie County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cstlucie%7C2027-01-1
  1

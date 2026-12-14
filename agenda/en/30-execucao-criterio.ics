@@ -10,31 +10,14 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-nj-salem-20261214@blrdevelopment.com
-DTSTAMP:20261214T004950Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Auction Salem\, NJ · Sheriff sale · 15 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 1
- 5 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Csalem%7C2026-12-14\n\nData from official county
-  notices and calendars. Date\, place and list may change: always confirm o
- n the official site.
-LOCATION:Salem County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Csalem%7C2026-12-14
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-nj-essex-20261215@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Auction Essex\, NJ · Sheriff sale · 83 lots
+SUMMARY:Auction Essex\, NJ · Sheriff sale · 72 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 8
- 3 · 6 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 7
+ 2 · 5 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cessex%7C2026-12-15\n\nData from official county
   notices and calendars. Date\, place and list may change: always confirm o
  n the official site.
@@ -45,13 +28,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-cumberland-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Cumberland\, NJ · Sheriff sale · 33 lots
+SUMMARY:Auction Cumberland\, NJ · Sheriff sale · 29 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 3
- 3 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
+ 9 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Ccumberland%7C2026-12-16\n\nData from official c
  ounty notices and calendars. Date\, place and list may change: always conf
  irm on the official site.
@@ -62,31 +45,14 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-nj-union-20261216@blrdevelopment.com
-DTSTAMP:20261214T004950Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Union\, NJ · Sheriff sale · 24 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
- 4 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Cunion%7C2026-12-16\n\nData from official county
-  notices and calendars. Date\, place and list may change: always confirm o
- n the official site.
-LOCATION:Union County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cunion%7C2026-12-16
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-nj-bergen-20261218@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Auction Bergen\, NJ · Sheriff sale · 34 lots
+SUMMARY:Auction Bergen\, NJ · Sheriff sale · 32 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 3
- 4 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 2 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cbergen%7C2026-12-18\n\nData from official count
  y notices and calendars. Date\, place and list may change: always confirm 
  on the official site.
@@ -97,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 34 lots
@@ -115,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 28 lots
@@ -133,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-allegheny-20270104@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Allegheny\, PA · Sheriff sale · 349 lots
@@ -152,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270105@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 77 lots
@@ -169,16 +135,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-camden-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Camden\, NJ · Sheriff sale · 177 lots
+SUMMARY:Auction Camden\, NJ · Sheriff sale · 174 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 1
- 77 · 11 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopm
- ent.com/?lang=en#leilao-NJ%7Ccamden%7C2027-01-06\n\nData from official cou
- nty notices and calendars. Date\, place and list may change: always confir
- m on the official site.
+ 74 · 5 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopme
+ nt.com/?lang=en#leilao-NJ%7Ccamden%7C2027-01-06\n\nData from official coun
+ ty notices and calendars. Date\, place and list may change: always confirm
+  on the official site.
 LOCATION:Camden County\, NJ · salesweb.civilview.com
 URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Ccamden%7C2027-01-06
 CATEGORIES:Foreclosure
@@ -186,13 +152,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-middlesex-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Middlesex\, NJ · Sheriff sale · 94 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 9
- 4 · 7 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 4 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cmiddlesex%7C2027-01-06\n\nData from official co
  unty notices and calendars. Date\, place and list may change: always confi
  rm on the official site.
@@ -204,13 +170,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-gloucester-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Gloucester\, NJ · Sheriff sale · 71 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 7
- 1 · 4 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 1 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cgloucester%7C2027-01-06\n\nData from official c
  ounty notices and calendars. Date\, place and list may change: always conf
  irm on the official site.
@@ -222,13 +188,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-union-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Union\, NJ · Sheriff sale · 52 lots
+SUMMARY:Auction Union\, NJ · Sheriff sale · 51 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 5
- 2 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 1 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-06\n\nData from official county
   notices and calendars. Date\, place and list may change: always confirm o
  n the official site.
@@ -238,67 +204,14 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-nj-capemay-20270106@blrdevelopment.com
-DTSTAMP:20261214T004950Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Cape May\, NJ · Sheriff sale · 22 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
- 2 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Ccapemay%7C2027-01-06\n\nData from official coun
- ty notices and calendars. Date\, place and list may change: always confirm
-  on the official site.
-LOCATION:Cape May County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Ccapemay%7C2027-01-0
- 6
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-burlington-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+UID:blr-nj-hudson-20270107@blrdevelopment.com
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Auction Burlington\, NJ · Sheriff sale · 60 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 6
- 0 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Cburlington%7C2027-01-07\n\nData from official c
- ounty notices and calendars. Date\, place and list may change: always conf
- irm on the official site.
-LOCATION:Burlington County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cburlington%7C2027-0
- 1-07
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-morris-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Auction Morris\, NJ · Sheriff sale · 51 lots
+SUMMARY:Auction Hudson\, NJ · Sheriff sale · 50 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 5
- 1 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Cmorris%7C2027-01-07\n\nData from official count
- y notices and calendars. Date\, place and list may change: always confirm 
- on the official site.
-LOCATION:Morris County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cmorris%7C2027-01-07
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-hudson-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Auction Hudson\, NJ · Sheriff sale · 49 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 4
- 9 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 0 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Chudson%7C2027-01-07\n\nData from official count
  y notices and calendars. Date\, place and list may change: always confirm 
  on the official site.
@@ -308,8 +221,25 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nj-morris-20270107@blrdevelopment.com
+DTSTAMP:20261214T045523Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Morris\, NJ · Sheriff sale · 50 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 5
+ 0 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ t.com/?lang=en#leilao-NJ%7Cmorris%7C2027-01-07\n\nData from official count
+ y notices and calendars. Date\, place and list may change: always confirm 
+ on the official site.
+LOCATION:Morris County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cmorris%7C2027-01-07
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-nj-atlantic-20270107@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Atlantic\, NJ · Sheriff sale · 22 lots
@@ -327,13 +257,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-bergen-20270108@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Bergen\, NJ · Sheriff sale · 97 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 9
- 7 · 6 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 7 · 4 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cbergen%7C2027-01-08\n\nData from official count
  y notices and calendars. Date\, place and list may change: always confirm 
  on the official site.
@@ -344,13 +274,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-monmouth-20270111@blrdevelopment.com
-DTSTAMP:20261214T004950Z
+DTSTAMP:20261214T045523Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Monmouth\, NJ · Sheriff sale · 78 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 7
- 8 · 4 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 8 · 2 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cmonmouth%7C2027-01-11\n\nData from official cou
  nty notices and calendars. Date\, place and list may change: always confir
  m on the official site.
