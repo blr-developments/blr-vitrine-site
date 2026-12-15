@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261214T045523Z
+DTSTAMP:20261215T005921Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Leilão Palm Beach\, FL · Tax deed · 11 lotes
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stlucie-20270111@blrdevelopment.com
-DTSTAMP:20261214T045523Z
+DTSTAMP:20261215T005921Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Leilão Saint Lucie\, FL · Tax deed · 8 lotes
@@ -44,6 +44,25 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  no site oficial.
 LOCATION:Saint Lucie County\, FL · online
 URL:https://www.blrdevelopment.com/#leilao-FL%7Cstlucie%7C2027-01-11
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-palmbeach-20270113@blrdevelopment.com
+DTSTAMP:20261215T005921Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Leilão Palm Beach\, FL · Tax deed · 45 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 12/0
+ 1/2027\nLotes publicados: 45 · 29 no critério BLR\nSite oficial do leil
+ ão: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=P
+ REVIEW&AUCTIONDATE=01/13/2027\nVer na Vitrine BLR: https://www.blrdevelopm
+ ent.com/#leilao-FL%7Cpalmbeach%7C2027-01-13\n\nDados dos editais e calend
+ ários oficiais dos condados. Data\, local e lista podem mudar: confirme s
+ empre no site oficial.
+LOCATION:Palm Beach County\, FL · online
+URL:https://www.blrdevelopment.com/#leilao-FL%7Cpalmbeach%7C2027-01-13
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
