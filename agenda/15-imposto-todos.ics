@@ -10,97 +10,26 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-lee-20261215@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Leilão Lee\, FL · Tax deed · 5 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 14/1
- 2/2026\nLotes publicados: 5\nSite oficial do leilão: https://lee.realtaxd
- eed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/15/2026\n
- Ver na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Clee%7C2026
- -12-15\n\nDados dos editais e calendários oficiais dos condados. Data\, l
- ocal e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Lee County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Clee%7C2026-12-15
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-pinellas-20261216@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Pinellas\, FL · Tax deed · 44 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nLotes publicados: 44\nSite oficial do leilão: https://pinellas.re
- altaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/16/
- 2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Cpine
- llas%7C2026-12-16\n\nDados dos editais e calendários oficiais dos condado
- s. Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Pinellas County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Cpinellas%7C2026-12-16
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-palmbeach-20261216@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Palm Beach\, FL · Tax deed · 11 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nLotes publicados: 11 · 8 no critério BLR\nSite oficial do leilã
- o: https://palmbeach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PRE
- VIEW&AUCTIONDATE=12/16/2026\nVer na Vitrine BLR: https://www.blrdevelopmen
- t.com/#leilao-FL%7Cpalmbeach%7C2026-12-16\n\nDados dos editais e calendár
- ios oficiais dos condados. Data\, local e lista podem mudar: confirme semp
- re no site oficial.
-LOCATION:Palm Beach County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Cpalmbeach%7C2026-12-16
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-clay-20261216@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Clay\, FL · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 15/1
- 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://clay.
- realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/1
- 6/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Ccl
- ay%7C2026-12-16\n\nDados dos editais e calendários oficiais dos condados.
-  Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Clay County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Cclay%7C2026-12-16
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-martin-20261217@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+UID:blr-fl-polk-20261217@blrdevelopment.com
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Leilão Martin\, NC · Tax deed · 4 lotes
+SUMMARY:Leilão Polk\, FL · Tax deed
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
- 4\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cmartin%
- 7C2026-12-17\n\nDados dos editais e calendários oficiais dos condados. Da
- ta\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Martin County\, NC · presencial
-URL:https://www.blrdevelopment.com/#leilao-NC%7Cmartin%7C2026-12-17
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 16/1
+ 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://polk.
+ realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/1
+ 7/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Cpo
+ lk%7C2026-12-17\n\nDados dos editais e calendários oficiais dos condados.
+  Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/#leilao-FL%7Cpolk%7C2026-12-17
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Leilão Cochise\, AZ · Tax deed · 93 lotes
@@ -117,8 +46,24 @@ CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nc-mecklenburg-20261219@blrdevelopment.com
+DTSTAMP:20261218T020940Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Leilão Mecklenburg\, NC · Tax deed · 2 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
+ 2\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cmecklen
+ burg%7C2026-12-19\n\nDados dos editais e calendários oficiais dos condado
+ s. Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Mecklenburg County\, NC · presencial
+URL:https://www.blrdevelopment.com/#leilao-NC%7Cmecklenburg%7C2026-12-19
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Leilão Mississippi\, AR · Tax deed · 1 lote
@@ -134,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes
@@ -152,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Leilão Fulton\, AR · Tax deed · 1 lote
@@ -163,6 +108,22 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
   local e lista podem mudar: confirme sempre no site oficial.
 LOCATION:Fulton County\, AR · online
 URL:https://www.blrdevelopment.com/#leilao-AR%7Cfulton%7C2026-12-27
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ar-arkansas-20261231@blrdevelopment.com
+DTSTAMP:20261218T020940Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Leilão Arkansas\, AR · Tax deed · 1 lote
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nLotes publicados: 1\nV
+ er na Vitrine BLR: https://www.blrdevelopment.com/#leilao-AR%7Carkansas%7C
+ 2026-12-31\n\nDados dos editais e calendários oficiais dos condados. Data
+ \, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Arkansas County\, AR · online
+URL:https://www.blrdevelopment.com/#leilao-AR%7Carkansas%7C2026-12-31
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT

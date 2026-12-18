@@ -10,19 +10,19 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-tx-grayson-20261217@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Leilão Grayson\, TX · Tesouro dos EUA · 1 lote
+UID:blr-fl-osceola-20270115@blrdevelopment.com
+DTSTAMP:20261218T020940Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Leilão Osceola\, FL · Tesouro dos EUA · 1 lote
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tesouro dos EUA\nGrupo: Banco ou governo\nOnde: Tesouro dos EUA\nLotes 
  publicados: 1\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-
- TX%7Cgrayson%7C2026-12-17\n\nDados dos editais e calendários oficiais dos
+ FL%7Cosceola%7C2027-01-15\n\nDados dos editais e calendários oficiais dos
   condados. Data\, local e lista podem mudar: confirme sempre no site ofici
  al.
-LOCATION:Grayson County\, TX · Tesouro dos EUA
-URL:https://www.blrdevelopment.com/#leilao-TX%7Cgrayson%7C2026-12-17
+LOCATION:Osceola County\, FL · Tesouro dos EUA
+URL:https://www.blrdevelopment.com/#leilao-FL%7Cosceola%7C2027-01-15
 CATEGORIES:Banco ou governo
 TRANSP:TRANSPARENT
 END:VEVENT

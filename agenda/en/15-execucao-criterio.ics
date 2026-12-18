@@ -10,48 +10,13 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-nj-essex-20261215@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Auction Essex\, NJ · Sheriff sale · 72 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 7
- 2 · 5 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Cessex%7C2026-12-15\n\nData from official county
-  notices and calendars. Date\, place and list may change: always confirm o
- n the official site.
-LOCATION:Essex County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cessex%7C2026-12-15
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-cumberland-20261216@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Auction Cumberland\, NJ · Sheriff sale · 29 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
- 9 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Ccumberland%7C2026-12-16\n\nData from official c
- ounty notices and calendars. Date\, place and list may change: always conf
- irm on the official site.
-LOCATION:Cumberland County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Ccumberland%7C2026-1
- 2-16
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-nj-bergen-20261218@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Auction Bergen\, NJ · Sheriff sale · 32 lots
+SUMMARY:Auction Bergen\, NJ · Sheriff sale · 22 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 3
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
  2 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cbergen%7C2026-12-18\n\nData from official count
  y notices and calendars. Date\, place and list may change: always confirm 
@@ -63,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 34 lots
@@ -81,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 28 lots

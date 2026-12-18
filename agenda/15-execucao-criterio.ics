@@ -11,48 +11,14 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-nj-essex-20261215@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Leilão Essex\, NJ · Sheriff sale · 72 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
- om\nLotes publicados: 72 · 5 no critério BLR\nVer na Vitrine BLR: https:
- //www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2026-12-15\n\nDados dos edit
- ais e calendários oficiais dos condados. Data\, local e lista podem mudar
- : confirme sempre no site oficial.
-LOCATION:Essex County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/#leilao-NJ%7Cessex%7C2026-12-15
-CATEGORIES:Execução de hipoteca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nj-cumberland-20261216@blrdevelopment.com
-DTSTAMP:20261215T005921Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Leilão Cumberland\, NJ · Sheriff sale · 29 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
- om\nLotes publicados: 29 · 1 no critério BLR\nVer na Vitrine BLR: https:
- //www.blrdevelopment.com/#leilao-NJ%7Ccumberland%7C2026-12-16\n\nDados dos
-  editais e calendários oficiais dos condados. Data\, local e lista podem 
- mudar: confirme sempre no site oficial.
-LOCATION:Cumberland County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/#leilao-NJ%7Ccumberland%7C2026-12-16
-CATEGORIES:Execução de hipoteca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-nj-bergen-20261218@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 32 lotes
+SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 22 lotes
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
- om\nLotes publicados: 32 · 1 no critério BLR\nVer na Vitrine BLR: https:
+ om\nLotes publicados: 22 · 1 no critério BLR\nVer na Vitrine BLR: https:
  //www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2026-12-18\n\nDados dos edi
  tais e calendários oficiais dos condados. Data\, local e lista podem muda
  r: confirme sempre no site oficial.
@@ -63,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 34 lotes
@@ -80,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261215T005921Z
+DTSTAMP:20261218T020940Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 28 lotes
