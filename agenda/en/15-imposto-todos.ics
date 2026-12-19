@@ -10,62 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-polk-20261217@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Auction Polk\, FL · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/16/2026\nlot lis
- t not published yet\nOfficial auction site: https://polk.realtaxdeed.com/i
- ndex.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/17/2026\nSee it on
-  BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2
- 026-12-17\n\nData from official county notices and calendars. Date\, place
-  and list may change: always confirm on the official site.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2026-12-17
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Auction Cochise\, AZ · Tax deed · 93 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: balcão (OTC) — oferta por correio/pessoalmen
- te ao Board of Supervisors\nPublished lots: 93\nSee it on BLR Vitrine: htt
- ps://www.blrdevelopment.com/?lang=en#leilao-AZ%7Ccochise%7C2026-12-18\n\nD
- ata from official county notices and calendars. Date\, place and list may 
- change: always confirm on the official site.
-LOCATION:Cochise County\, AZ · balcão (OTC) — oferta por correio/pessoa
- lmente ao Board of Supervisors
-URL:https://www.blrdevelopment.com/?lang=en#leilao-AZ%7Ccochise%7C2026-12-1
- 8
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-mecklenburg-20261219@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Auction Mecklenburg\, NC · Tax deed · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: in person\nPublished lots: 2\nSee it on BLR Vit
- rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C20
- 26-12-19\n\nData from official county notices and calendars. Date\, place 
- and list may change: always confirm on the official site.
-LOCATION:Mecklenburg County\, NC · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cmecklenburg%7C2026-
- 12-19
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Auction Mississippi\, AR · Tax deed · 1 lot
@@ -82,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Auction Manatee\, FL · Tax deed · 18 lots
@@ -101,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -117,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot

@@ -10,60 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-polk-20261217@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Leilão Polk\, FL · Tax deed
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 16/1
- 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://polk.
- realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/1
- 7/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Cpo
- lk%7C2026-12-17\n\nDados dos editais e calendários oficiais dos condados.
-  Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/#leilao-FL%7Cpolk%7C2026-12-17
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-az-cochise-20261218@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Leilão Cochise\, AZ · Tax deed · 93 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: balcão (OTC) — oferta por c
- orreio/pessoalmente ao Board of Supervisors\nLotes publicados: 93\nVer na 
- Vitrine BLR: https://www.blrdevelopment.com/#leilao-AZ%7Ccochise%7C2026-12
- -18\n\nDados dos editais e calendários oficiais dos condados. Data\, loca
- l e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Cochise County\, AZ · balcão (OTC) — oferta por correio/pessoa
- lmente ao Board of Supervisors
-URL:https://www.blrdevelopment.com/#leilao-AZ%7Ccochise%7C2026-12-18
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-nc-mecklenburg-20261219@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Leilão Mecklenburg\, NC · Tax deed · 2 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
- 2\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cmecklen
- burg%7C2026-12-19\n\nDados dos editais e calendários oficiais dos condado
- s. Data\, local e lista podem mudar: confirme sempre no site oficial.
-LOCATION:Mecklenburg County\, NC · presencial
-URL:https://www.blrdevelopment.com/#leilao-NC%7Cmecklenburg%7C2026-12-19
-CATEGORIES:Imposto atrasado
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-ar-mississippi-20261220@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Leilão Mississippi\, AR · Tax deed · 1 lote
@@ -79,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes
@@ -97,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Leilão Fulton\, AR · Tax deed · 1 lote
@@ -113,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Leilão Arkansas\, AR · Tax deed · 1 lote

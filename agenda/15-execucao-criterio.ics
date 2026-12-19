@@ -11,25 +11,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-nj-bergen-20261218@blrdevelopment.com
-DTSTAMP:20261218T020940Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Leilão Bergen\, NJ · Sheriff sale · 22 lotes
-DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
- o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: salesweb.civilview.c
- om\nLotes publicados: 22 · 1 no critério BLR\nVer na Vitrine BLR: https:
- //www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2026-12-18\n\nDados dos edi
- tais e calendários oficiais dos condados. Data\, local e lista podem muda
- r: confirme sempre no site oficial.
-LOCATION:Bergen County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/#leilao-NJ%7Cbergen%7C2026-12-18
-CATEGORIES:Execução de hipoteca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 34 lotes
@@ -46,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261218T020940Z
+DTSTAMP:20261219T165626Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 28 lotes
