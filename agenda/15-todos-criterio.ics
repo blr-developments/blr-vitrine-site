@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261220T004722Z
+DTSTAMP:20261221T010149Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 34 lotes
@@ -28,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261220T004722Z
+DTSTAMP:20261221T010149Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Leilão Cuyahoga\, OH · Sheriff sale · 28 lotes
@@ -40,6 +40,24 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  empre no site oficial.
 LOCATION:Cuyahoga County\, OH · online
 URL:https://www.blrdevelopment.com/#leilao-OH%7Ccuyahoga%7C2026-12-28
+CATEGORIES:Execução de hipoteca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-pa-allegheny-20270104@blrdevelopment.com
+DTSTAMP:20261221T010149Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Leilão Allegheny\, PA · Sheriff sale · 295 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Sheriff sale\nGrupo: Execução de hipoteca\nOnde: virtual (videoconfer
+ ência)\, xerife de Allegheny\nLotes publicados: 295 · 154 no critério B
+ LR\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-PA%7Callegh
+ eny%7C2027-01-04\n\nDados dos editais e calendários oficiais dos condados
+ . Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Allegheny County\, PA · virtual (videoconferência)\, xerife de A
+ llegheny
+URL:https://www.blrdevelopment.com/#leilao-PA%7Callegheny%7C2027-01-04
 CATEGORIES:Execução de hipoteca
 TRANSP:TRANSPARENT
 END:VEVENT
