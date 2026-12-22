@@ -10,26 +10,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-oh-cuyahoga-20261221@blrdevelopment.com
-DTSTAMP:20261221T032912Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 34 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: online\nPublished lots: 34 · 1 meet BLR 
- criteria\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#l
- eilao-OH%7Ccuyahoga%7C2026-12-21\n\nData from official county notices and 
- calendars. Date\, place and list may change: always confirm on the officia
- l site.
-LOCATION:Cuyahoga County\, OH · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-OH%7Ccuyahoga%7C2026-12-
- 21
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 28 lots
@@ -47,13 +29,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-allegheny-20270104@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Auction Allegheny\, PA · Sheriff sale · 295 lots
+SUMMARY:Auction Allegheny\, PA · Sheriff sale · 286 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: virtual (videoconferência)\, xerife de A
- llegheny\nPublished lots: 295 · 154 meet BLR criteria\nSee it on BLR Vitr
+ llegheny\nPublished lots: 286 · 201 meet BLR criteria\nSee it on BLR Vitr
  ine: https://www.blrdevelopment.com/?lang=en#leilao-PA%7Callegheny%7C2027-
  01-04\n\nData from official county notices and calendars. Date\, place and
   list may change: always confirm on the official site.
@@ -61,6 +43,23 @@ LOCATION:Allegheny County\, PA · virtual (videoconferência)\, xerife de A
  llegheny
 URL:https://www.blrdevelopment.com/?lang=en#leilao-PA%7Callegheny%7C2027-01
  -04
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-essex-20270105@blrdevelopment.com
+DTSTAMP:20261222T013848Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Auction Essex\, NJ · Sheriff sale · 77 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 7
+ 7 · 6 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ t.com/?lang=en#leilao-NJ%7Cessex%7C2027-01-05\n\nData from official county
+  notices and calendars. Date\, place and list may change: always confirm o
+ n the official site.
+LOCATION:Essex County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cessex%7C2027-01-05
 CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT

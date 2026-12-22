@@ -11,17 +11,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Manatee\, FL · Tax deed · 18 lots
+SUMMARY:Auction Manatee\, FL · Tax deed
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/20/2026\nPublish
- ed lots: 18\nOfficial auction site: https://manatee.realforeclose.com/inde
- x.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee it on BL
- R Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2
- 026-12-21\n\nData from official county notices and calendars. Date\, place
-  and list may change: always confirm on the official site.
+ \nGroup: Tax sales\nWhere: online\nRegistration until: 12/20/2026\nlot lis
+ t not published yet\nOfficial auction site: https://manatee.realforeclose.
+ com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee 
+ it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cman
+ atee%7C2026-12-21\n\nData from official county notices and calendars. Date
+ \, place and list may change: always confirm on the official site.
 LOCATION:Manatee County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2026-12-2
  1
@@ -30,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Chowan\, NC · Tax deed
@@ -74,6 +74,41 @@ DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  ace and list may change: always confirm on the official site.
 LOCATION:Chowan County\, NC · in person
 URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cchowan%7C2027-01-04
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-lee-20270105@blrdevelopment.com
+DTSTAMP:20261222T013848Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Auction Lee\, FL · Tax deed · 75 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: online\nRegistration until: 01/04/2027\nPublish
+ ed lots: 75\nOfficial auction site: https://lee.realtaxdeed.com/index.cfm?
+ zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/05/2027\nSee it on BLR Vitr
+ ine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Clee%7C2027-01-05\
+ n\nData from official county notices and calendars. Date\, place and list 
+ may change: always confirm on the official site.
+LOCATION:Lee County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Clee%7C2027-01-05
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nc-beaufort-20270105@blrdevelopment.com
+DTSTAMP:20261222T013848Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Auction Beaufort\, NC · Tax deed · 4 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 4\nSee it on BLR Vit
+ rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cbeaufort%7C2027-
+ 01-05\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Beaufort County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cbeaufort%7C2027-01-
+ 05
 CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT

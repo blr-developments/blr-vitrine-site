@@ -11,17 +11,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Leilão Manatee\, FL · Tax deed · 18 lotes
+SUMMARY:Leilão Manatee\, FL · Tax deed
 DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 20/1
- 2/2026\nLotes publicados: 18\nSite oficial do leilão: https://manatee.rea
- lforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21
- /2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Cman
- atee%7C2026-12-21\n\nDados dos editais e calendários oficiais dos condado
- s. Data\, local e lista podem mudar: confirme sempre no site oficial.
+ 2/2026\nlista ainda não publicada\nSite oficial do leilão: https://manat
+ ee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE
+ =12/21/2026\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL
+ %7Cmanatee%7C2026-12-21\n\nDados dos editais e calendários oficiais dos c
+ ondados. Data\, local e lista podem mudar: confirme sempre no site oficial
+ .
 LOCATION:Manatee County\, FL · online
 URL:https://www.blrdevelopment.com/#leilao-FL%7Cmanatee%7C2026-12-21
 CATEGORIES:Imposto atrasado
@@ -29,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Leilão Fulton\, AR · Tax deed · 1 lote
@@ -45,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Leilão Arkansas\, AR · Tax deed · 1 lote
@@ -61,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261221T032912Z
+DTSTAMP:20261222T013848Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Leilão Chowan\, NC · Tax deed
@@ -72,6 +73,40 @@ DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
  dos. Data\, local e lista podem mudar: confirme sempre no site oficial.
 LOCATION:Chowan County\, NC · presencial
 URL:https://www.blrdevelopment.com/#leilao-NC%7Cchowan%7C2027-01-04
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-lee-20270105@blrdevelopment.com
+DTSTAMP:20261222T013848Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Leilão Lee\, FL · Tax deed · 75 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: online\nInscrição até: 04/0
+ 1/2027\nLotes publicados: 75\nSite oficial do leilão: https://lee.realtax
+ deed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/05/2027\
+ nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-FL%7Clee%7C202
+ 7-01-05\n\nDados dos editais e calendários oficiais dos condados. Data\, 
+ local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Lee County\, FL · online
+URL:https://www.blrdevelopment.com/#leilao-FL%7Clee%7C2027-01-05
+CATEGORIES:Imposto atrasado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nc-beaufort-20270105@blrdevelopment.com
+DTSTAMP:20261222T013848Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Leilão Beaufort\, NC · Tax deed · 4 lotes
+DESCRIPTION:Horário: confira no edital (a fonte não traz o horário)\nTip
+ o: Tax deed\nGrupo: Imposto atrasado\nOnde: presencial\nLotes publicados: 
+ 4\nVer na Vitrine BLR: https://www.blrdevelopment.com/#leilao-NC%7Cbeaufor
+ t%7C2027-01-05\n\nDados dos editais e calendários oficiais dos condados. 
+ Data\, local e lista podem mudar: confirme sempre no site oficial.
+LOCATION:Beaufort County\, NC · presencial
+URL:https://www.blrdevelopment.com/#leilao-NC%7Cbeaufort%7C2027-01-05
 CATEGORIES:Imposto atrasado
 TRANSP:TRANSPARENT
 END:VEVENT
