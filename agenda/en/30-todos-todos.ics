@@ -10,163 +10,18 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:blr-fl-charlotte-20261221@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Charlotte\, FL · Foreclosure
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
- al auction site: https://charlotte.realforeclose.com/index.cfm?zaction=AUC
- TION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee it on BLR Vitrine: https:
- //www.blrdevelopment.com/?lang=en#leilao-FL%7Ccharlotte%7C2026-12-21\n\nDa
- ta from official county notices and calendars. Date\, place and list may c
- hange: always confirm on the official site.
-LOCATION:Charlotte County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Ccharlotte%7C2026-12
- -21
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-hillsborough-20261221@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:blr-fl-hillsborough-20261222@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 SUMMARY:Auction Hillsborough\, FL · Foreclosure
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
  ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
  al auction site: https://hillsborough.realforeclose.com/index.cfm?zaction=
- AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee it on BLR Vitrine: htt
- ps://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2026-12-21
+ AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: htt
+ ps://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2026-12-22
  \n\nData from official county notices and calendars. Date\, place and list
   may change: always confirm on the official site.
-LOCATION:Hillsborough County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2026
- -12-21
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-manatee-20261221@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Manatee\, FL · Tax deed
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
- \nGroup: Tax sales\nWhere: online\nRegistration until: 12/20/2026\nlot lis
- t not published yet\nOfficial auction site: https://manatee.realforeclose.
- com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee 
- it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cman
- atee%7C2026-12-21\n\nData from official county notices and calendars. Date
- \, place and list may change: always confirm on the official site.
-LOCATION:Manatee County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2026-12-2
- 1
-CATEGORIES:Tax sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-orange-20261221@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Orange\, FL · Foreclosure
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
- al auction site: https://myorangeclerk.realforeclose.com/index.cfm?zaction
- =AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee it on BLR Vitrine: ht
- tps://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-21\n\nD
- ata from official county notices and calendars. Date\, place and list may 
- change: always confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-21
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-sarasota-20261221@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Auction Sarasota\, FL · Foreclosure
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
- al auction site: https://sarasota.realforeclose.com/index.cfm?zaction=AUCT
- ION&Zmethod=PREVIEW&AUCTIONDATE=12/21/2026\nSee it on BLR Vitrine: https:/
- /www.blrdevelopment.com/?lang=en#leilao-FL%7Csarasota%7C2026-12-21\n\nData
-  from official county notices and calendars. Date\, place and list may cha
- nge: always confirm on the official site.
-LOCATION:Sarasota County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Csarasota%7C2026-12-
- 21
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ia-scott-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Scott\, IA · Sheriff sale · 6 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 6
- \nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IA
- %7Cscott%7C2026-12-22\n\nData from official county notices and calendars. 
- Date\, place and list may change: always confirm on the official site.
-LOCATION:Scott County\, IA · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-IA%7Cscott%7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ks-shawnee-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Shawnee\, KS · Sheriff sale · 3 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 3
- \nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-KS
- %7Cshawnee%7C2026-12-22\n\nData from official county notices and calendars
- . Date\, place and list may change: always confirm on the official site.
-LOCATION:Shawnee County\, KS · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-KS%7Cshawnee%7C2026-12-2
- 2
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-orange-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Orange\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
- Zmethod=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-22\n\nData from 
- official county notices and calendars. Date\, place and list may change: a
- lways confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-hillsborough-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://hillsborough.realforeclose.com/index.cfm?zaction=AUCTION&Z
- method=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://www.
- blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2026-12-22\n\nData 
- from official county notices and calendars. Date\, place and list may chan
- ge: always confirm on the official site.
 LOCATION:Hillsborough County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2026
  -12-22
@@ -174,146 +29,44 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-pasco-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+UID:blr-fl-orange-20261222@blrdevelopment.com
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
+SUMMARY:Auction Orange\, FL · Foreclosure
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
- PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://www.blrdeve
- lopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-22\n\nData from official 
- county notices and calendars. Date\, place and list may change: always con
- firm on the official site.
+ ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
+ al auction site: https://myorangeclerk.realforeclose.com/index.cfm?zaction
+ =AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: ht
+ tps://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-22\n\nD
+ ata from official county notices and calendars. Date\, place and list may 
+ change: always confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2026-12-22
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-pasco-20261222@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Auction Pasco\, FL · Foreclosure
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
+ al auction site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION
+ &Zmethod=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://ww
+ w.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-22\n\nData from 
+ official county notices and calendars. Date\, place and list may change: a
+ lways confirm on the official site.
 LOCATION:Pasco County\, FL · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-22
 CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-polk-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Polk\, FL · Foreclosure · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
- REVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://www.blrdevel
- opment.com/?lang=en#leilao-FL%7Cpolk%7C2026-12-22\n\nData from official co
- unty notices and calendars. Date\, place and list may change: always confi
- rm on the official site.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-oh-clermont-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Clermont\, OH · Sheriff sale · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nSee it on BLR 
- Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-OH%7Cclermont%7C20
- 26-12-22\n\nData from official county notices and calendars. Date\, place 
- and list may change: always confirm on the official site.
-LOCATION:Clermont County\, OH · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-OH%7Cclermont%7C2026-12-
- 22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-dc-districtofcolumbia-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction District of Columbia\, DC · Sheriff sale · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: app.hwestauctions.com (Harvey West)\nPubl
- ished lots: 1\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang
- =en#leilao-DC%7Cdistrictofcolumbia%7C2026-12-22\n\nData from official coun
- ty notices and calendars. Date\, place and list may change: always confirm
-  on the official site.
-LOCATION:District of Columbia County\, DC · app.hwestauctions.com (Harvey 
- West)
-URL:https://www.blrdevelopment.com/?lang=en#leilao-DC%7Cdistrictofcolumbia%
- 7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-ks-labette-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Labette\, KS · Sheriff sale · 1 lot
-DESCRIPTION:Time: 10:00 (local time)\nType: Sheriff sale\nGroup: Foreclosur
- e\nWhere: in person\nPublished lots: 1\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-KS%7Clabette%7C2026-12-22\n\nData from
-  official county notices and calendars. Date\, place and list may change: 
- always confirm on the official site.
-LOCATION:Labette County\, KS · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-KS%7Clabette%7C2026-12-2
- 2
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-or-lane-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Lane\, OR · Sheriff sale · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: in person\nPublished lots: 1\nSee it on B
- LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-OR%7Clane%7C202
- 6-12-22\n\nData from official county notices and calendars. Date\, place a
- nd list may change: always confirm on the official site.
-LOCATION:Lane County\, OR · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-OR%7Clane%7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wv-berkeley-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Berkeley\, WV · Sheriff sale · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: in person\nPublished lots: 1\nSee it on B
- LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cberkeley%7
- C2026-12-22\n\nData from official county notices and calendars. Date\, pla
- ce and list may change: always confirm on the official site.
-LOCATION:Berkeley County\, WV · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cberkeley%7C2026-12-
- 22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-wv-cabell-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Auction Cabell\, WV · Sheriff sale · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: in person\nPublished lots: 1\nSee it on B
- LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-WV%7Ccabell%7C2
- 026-12-22\n\nData from official county notices and calendars. Date\, place
-  and list may change: always confirm on the official site.
-LOCATION:Cabell County\, WV · in person
-URL:https://www.blrdevelopment.com/?lang=en#leilao-WV%7Ccabell%7C2026-12-22
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-pinellas-20261222@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Auction Pinellas\, FL · Foreclosure
@@ -331,8 +84,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-polk-20261222@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Auction Polk\, FL · Foreclosure
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
+ al auction site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&
+ Zmethod=PREVIEW&AUCTIONDATE=12/22/2026\nSee it on BLR Vitrine: https://www
+ .blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2026-12-22\n\nData from of
+ ficial county notices and calendars. Date\, place and list may change: alw
+ ays confirm on the official site.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2026-12-22
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-ok-tulsa-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Tulsa\, OK · Sheriff sale · 7 lots
@@ -348,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
@@ -367,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Polk\, FL · Foreclosure · 2 lots
@@ -385,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ri-providence-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Providence\, RI · Sheriff sale · 2 lots
@@ -402,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 2 lots
@@ -419,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -438,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-harford-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Harford\, MD · Sheriff sale · 1 lot
@@ -456,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-allen-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Allen\, OH · Sheriff sale · 1 lot
@@ -472,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-logan-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Logan\, OH · Sheriff sale · 1 lot
@@ -488,7 +259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-hillsborough-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Hillsborough\, NH · Sheriff sale · 1 lot
@@ -505,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-suffolk-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction Suffolk\, MA · Sheriff sale · 1 lot
@@ -522,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stlouis-20261223@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Auction St. Louis\, MN · Sheriff sale · 1 lot
@@ -539,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20261224@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 1 lot
@@ -555,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -570,8 +341,27 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-broward-20261228@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Auction Broward\, FL · Tax deed · 36 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: Broward County Legal Notices (edital oficial)\n
+ Published lots: 36\nSee it on BLR Vitrine: https://www.blrdevelopment.com/
+ ?lang=en#leilao-FL%7Cbroward%7C2026-12-28\n\nData from official county not
+ ices and calendars. Date\, place and list may change: always confirm on th
+ e official site.
+LOCATION:Broward County\, FL · Broward County Legal Notices (edital oficia
+ l)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cbroward%7C2026-12-2
+ 8
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 28 lots
@@ -589,7 +379,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
@@ -608,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Orange\, FL · Foreclosure · 2 lots
@@ -626,7 +416,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 2 lots
@@ -645,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 1 lot
@@ -664,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
@@ -682,7 +472,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-medina-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Medina\, OH · Sheriff sale · 1 lot
@@ -698,7 +488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ri-providence-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Providence\, RI · Sheriff sale · 1 lot
@@ -715,7 +505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-raleigh-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Raleigh\, WV · Sheriff sale · 1 lot
@@ -732,7 +522,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20261228@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Polk\, FL · Foreclosure
@@ -750,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-story-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Story\, IA · Sheriff sale · 3 lots
@@ -766,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-plymouth-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Plymouth\, MA · Sheriff sale · 2 lots
@@ -783,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-berkeley-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Berkeley\, WV · Sheriff sale · 2 lots
@@ -800,7 +590,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-cabell-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Cabell\, WV · Sheriff sale · 2 lots
@@ -816,7 +606,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Duval\, FL · Foreclosure · 1 lot
@@ -834,7 +624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
@@ -853,7 +643,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 1 lot
@@ -872,7 +662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -889,7 +679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-scott-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Scott\, IA · Sheriff sale · 1 lot
@@ -905,7 +695,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-or-lincoln-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Lincoln\, OR · Sheriff sale · 1 lot
@@ -922,7 +712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 1 lot
@@ -939,7 +729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampden-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Hampden\, MA · Sheriff sale · 1 lot
@@ -956,7 +746,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampshire-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Hampshire\, MA · Sheriff sale · 1 lot
@@ -973,7 +763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 1 lot
@@ -990,7 +780,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-wyoming-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Wyoming\, WV · Sheriff sale · 1 lot
@@ -1007,7 +797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Manatee\, FL · Foreclosure
@@ -1026,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Pinellas\, FL · Foreclosure
@@ -1045,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20261229@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Auction Polk\, FL · Foreclosure
@@ -1063,7 +853,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ok-tulsa-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Tulsa\, OK · Sheriff sale · 10 lots
@@ -1079,7 +869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-hunterdon-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Hunterdon\, NJ · Sheriff sale · 6 lots
@@ -1096,7 +886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-cumberland-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Cumberland\, NJ · Sheriff sale · 5 lots
@@ -1114,7 +904,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-co-delta-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Delta\, CO · Trustee sale · 4 lots
@@ -1130,7 +920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
@@ -1149,7 +939,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 2 lots
@@ -1167,26 +957,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-pasco-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Auction Pasco\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
- PREVIEW&AUCTIONDATE=12/30/2026\nSee it on BLR Vitrine: https://www.blrdeve
- lopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-30\n\nData from official 
- county notices and calendars. Date\, place and list may change: always con
- firm on the official site.
-LOCATION:Pasco County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-30
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-wv-ohio-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Ohio\, WV · Sheriff sale · 2 lots
@@ -1202,7 +974,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-columbia-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Columbia\, FL · Foreclosure · 1 lot
@@ -1218,8 +990,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pasco-20261230@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
+ PREVIEW&AUCTIONDATE=12/30/2026\nSee it on BLR Vitrine: https://www.blrdeve
+ lopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-30\n\nData from official 
+ county notices and calendars. Date\, place and list may change: always con
+ firm on the official site.
+LOCATION:Pasco County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2026-12-30
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-volusia-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -1238,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ri-providence-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Providence\, RI · Sheriff sale · 1 lot
@@ -1255,7 +1045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 1 lot
@@ -1272,7 +1062,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-worcester-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Worcester\, MA · Sheriff sale · 1 lot
@@ -1289,7 +1079,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stlouis-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction St. Louis\, MN · Sheriff sale · 1 lot
@@ -1306,7 +1096,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-randolph-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Randolph\, WV · Sheriff sale · 1 lot
@@ -1323,7 +1113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-wood-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Wood\, WV · Sheriff sale · 1 lot
@@ -1339,7 +1129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20261230@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Auction Manatee\, FL · Foreclosure
@@ -1358,7 +1148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot
@@ -1375,13 +1165,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-allegheny-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Allegheny\, PA · Sheriff sale · 286 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: virtual (videoconferência)\, xerife de A
- llegheny\nPublished lots: 286 · 201 meet BLR criteria\nSee it on BLR Vitr
+ llegheny\nPublished lots: 286 · 200 meet BLR criteria\nSee it on BLR Vitr
  ine: https://www.blrdevelopment.com/?lang=en#leilao-PA%7Callegheny%7C2027-
  01-04\n\nData from official county notices and calendars. Date\, place and
   list may change: always confirm on the official site.
@@ -1394,7 +1184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 8 lots
@@ -1411,7 +1201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Duval\, FL · Foreclosure · 6 lots
@@ -1429,7 +1219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 6 lots
@@ -1448,7 +1238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 5 lots
@@ -1467,7 +1257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Pasco\, FL · Foreclosure · 4 lots
@@ -1485,7 +1275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 2 lots
@@ -1502,7 +1292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-essex-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Essex\, MA · Sheriff sale · 2 lots
@@ -1518,7 +1308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 1 lot
@@ -1537,7 +1327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Orange\, FL · Foreclosure · 1 lot
@@ -1555,7 +1345,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Polk\, FL · Foreclosure · 1 lot
@@ -1573,7 +1363,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -1592,7 +1382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-allegany-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Allegany\, MD · Sheriff sale · 1 lot
@@ -1610,7 +1400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-howard-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Howard\, MD · Sheriff sale · 1 lot
@@ -1627,7 +1417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-montgomery-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Montgomery\, MD · Sheriff sale · 1 lot
@@ -1645,7 +1435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-washington-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Washington\, MD · Sheriff sale · 1 lot
@@ -1663,7 +1453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-wicomico-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Wicomico\, MD · Sheriff sale · 1 lot
@@ -1681,7 +1471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-hillsborough-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Hillsborough\, NH · Sheriff sale · 1 lot
@@ -1698,7 +1488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -1715,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Chowan\, NC · Tax deed
@@ -1731,7 +1521,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-tx-harris-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Harris\, TX · Tax deed · 112 lots
@@ -1747,7 +1537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 77 lots
@@ -1764,7 +1554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Lee\, FL · Tax deed · 75 lots
@@ -1782,7 +1572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-passaic-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Passaic\, NJ · Sheriff sale · 35 lots
@@ -1799,7 +1589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-il-lake-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Lake\, IL · Sheriff sale · 24 lots
@@ -1815,7 +1605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Polk\, FL · Foreclosure · 10 lots
@@ -1833,7 +1623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-baltimorecity-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Baltimore city\, MD · Sheriff sale · 7 lots
@@ -1851,7 +1641,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-princegeorges-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Prince George's\, MD · Sheriff sale · 5 lots
@@ -1869,7 +1659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-or-multnomah-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Multnomah\, OR · Sheriff sale · 5 lots
@@ -1886,7 +1676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ky-kenton-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Kenton\, KY · Sheriff sale · 5 lots
@@ -1902,7 +1692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 4 lots
@@ -1921,7 +1711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-charles-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Charles\, MD · Sheriff sale · 4 lots
@@ -1939,7 +1729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-beaufort-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Beaufort\, NC · Tax deed · 4 lots
@@ -1956,7 +1746,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Duval\, FL · Foreclosure · 3 lots
@@ -1974,7 +1764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Orange\, FL · Foreclosure · 3 lots
@@ -1992,7 +1782,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Pasco\, FL · Foreclosure · 3 lots
@@ -2010,7 +1800,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-baltimore-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Baltimore\, MD · Sheriff sale · 3 lots
@@ -2028,7 +1818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-howard-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Howard\, MD · Sheriff sale · 3 lots
@@ -2045,7 +1835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-montgomery-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Montgomery\, MD · Sheriff sale · 3 lots
@@ -2063,7 +1853,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-bartholomew-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Bartholomew\, IN · Sheriff sale · 3 lots
@@ -2081,7 +1871,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-jackson-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Jackson\, IN · Sheriff sale · 3 lots
@@ -2098,7 +1888,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Manatee\, FL · Foreclosure · 2 lots
@@ -2117,7 +1907,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-clermont-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Clermont\, OH · Sheriff sale · 2 lots
@@ -2134,7 +1924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Pinellas\, FL · Foreclosure · 1 lot
@@ -2153,7 +1943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-annearundel-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Anne Arundel\, MD · Sheriff sale · 1 lot
@@ -2171,7 +1961,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-carroll-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Carroll\, MD · Sheriff sale · 1 lot
@@ -2189,7 +1979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ks-shawnee-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Shawnee\, KS · Sheriff sale · 1 lot
@@ -2206,7 +1996,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-carroll-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Carroll\, NH · Sheriff sale · 1 lot
@@ -2223,7 +2013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-hillsborough-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Hillsborough\, NH · Sheriff sale · 1 lot
@@ -2240,7 +2030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-merrimack-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Merrimack\, NH · Sheriff sale · 1 lot
@@ -2257,7 +2047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -2274,7 +2064,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-scott-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Scott\, IA · Sheriff sale · 1 lot
@@ -2290,7 +2080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-woodbury-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Woodbury\, IA · Sheriff sale · 1 lot
@@ -2307,7 +2097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 1 lot
@@ -2324,7 +2114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-plymouth-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Plymouth\, MA · Sheriff sale · 1 lot
@@ -2341,7 +2131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-worcester-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Worcester\, MA · Sheriff sale · 1 lot
@@ -2358,7 +2148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 1 lot
@@ -2375,7 +2165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-hampshire-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Hampshire\, WV · Sheriff sale · 1 lot
@@ -2392,7 +2182,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-pendleton-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Pendleton\, WV · Sheriff sale · 1 lot
@@ -2409,7 +2199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Hillsborough\, FL · Foreclosure
@@ -2428,7 +2218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-wyoming-20270105@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Wyoming\, WV · Sheriff sale
@@ -2445,13 +2235,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-camden-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Camden\, NJ · Sheriff sale · 163 lots
+SUMMARY:Auction Camden\, NJ · Sheriff sale · 160 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 1
- 63 · 5 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopme
+ 60 · 5 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopme
  nt.com/?lang=en#leilao-NJ%7Ccamden%7C2027-01-06\n\nData from official coun
  ty notices and calendars. Date\, place and list may change: always confirm
   on the official site.
@@ -2462,7 +2252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 96 lots
@@ -2480,13 +2270,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-middlesex-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Middlesex\, NJ · Sheriff sale · 90 lots
+SUMMARY:Auction Middlesex\, NJ · Sheriff sale · 88 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 9
- 0 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 8
+ 8 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cmiddlesex%7C2027-01-06\n\nData from official co
  unty notices and calendars. Date\, place and list may change: always confi
  rm on the official site.
@@ -2498,13 +2288,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-gloucester-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Gloucester\, NJ · Sheriff sale · 69 lots
+SUMMARY:Auction Gloucester\, NJ · Sheriff sale · 66 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 6
- 9 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 6 · 3 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cgloucester%7C2027-01-06\n\nData from official c
  ounty notices and calendars. Date\, place and list may change: always conf
  irm on the official site.
@@ -2516,13 +2306,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-union-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Union\, NJ · Sheriff sale · 51 lots
+SUMMARY:Auction Union\, NJ · Sheriff sale · 49 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 5
- 1 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 4
+ 9 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-06\n\nData from official county
   notices and calendars. Date\, place and list may change: always confirm o
  n the official site.
@@ -2533,7 +2323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-tippecanoe-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Tippecanoe\, IN · Sheriff sale · 21 lots
@@ -2551,13 +2341,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-capemay-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Auction Cape May\, NJ · Sheriff sale · 18 lots
+SUMMARY:Auction Cape May\, NJ · Sheriff sale · 17 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 1
- 8\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-N
+ 7\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-N
  J%7Ccapemay%7C2027-01-06\n\nData from official county notices and calendar
  s. Date\, place and list may change: always confirm on the official site.
 LOCATION:Cape May County\, NJ · salesweb.civilview.com
@@ -2568,7 +2358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Duval\, FL · Foreclosure · 9 lots
@@ -2586,7 +2376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stlouis-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction St. Louis\, MN · Sheriff sale · 8 lots
@@ -2603,7 +2393,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ok-tulsa-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Tulsa\, OK · Sheriff sale · 7 lots
@@ -2619,7 +2409,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Manatee\, FL · Foreclosure · 6 lots
@@ -2638,7 +2428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Pinellas\, FL · Foreclosure · 5 lots
@@ -2657,7 +2447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-sussex-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Sussex\, NJ · Sheriff sale · 5 lots
@@ -2673,7 +2463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-wood-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Wood\, WV · Sheriff sale · 5 lots
@@ -2689,7 +2479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 4 lots
@@ -2708,7 +2498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-lorain-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Lorain\, OH · Sheriff sale · 4 lots
@@ -2724,7 +2514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-co-delta-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Delta\, CO · Trustee sale · 4 lots
@@ -2740,7 +2530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 4 lots
@@ -2757,7 +2547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 3 lots
@@ -2776,7 +2566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
@@ -2795,7 +2585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Orange\, FL · Foreclosure · 3 lots
@@ -2813,7 +2603,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Volusia\, FL · Foreclosure · 3 lots
@@ -2832,7 +2622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-benton-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Benton\, IN · Sheriff sale · 3 lots
@@ -2848,7 +2638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-columbia-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Columbia\, FL · Foreclosure · 2 lots
@@ -2865,7 +2655,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-putnam-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Putnam\, IN · Sheriff sale · 2 lots
@@ -2881,7 +2671,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-hillsborough-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Hillsborough\, NH · Sheriff sale · 2 lots
@@ -2898,7 +2688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-or-jackson-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Jackson\, OR · Sheriff sale · 2 lots
@@ -2915,7 +2705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 2 lots
@@ -2932,7 +2722,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-kanawha-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Kanawha\, WV · Sheriff sale · 2 lots
@@ -2949,7 +2739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
@@ -2967,7 +2757,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-allegany-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Allegany\, MD · Sheriff sale · 1 lot
@@ -2985,7 +2775,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-cecil-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Cecil\, MD · Sheriff sale · 1 lot
@@ -3001,7 +2791,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-frederick-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Frederick\, MD · Sheriff sale · 1 lot
@@ -3019,7 +2809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-harford-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Harford\, MD · Sheriff sale · 1 lot
@@ -3037,7 +2827,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-montgomery-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Montgomery\, MD · Sheriff sale · 1 lot
@@ -3055,7 +2845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-stmarys-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction St. Mary's\, MD · Sheriff sale · 1 lot
@@ -3073,7 +2863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Baxter\, AR · Tax deed · 1 lot
@@ -3089,7 +2879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 1 lot
@@ -3106,7 +2896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-worcester-20270106@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Worcester\, MA · Sheriff sale · 1 lot
@@ -3123,7 +2913,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-burlington-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Burlington\, NJ · Sheriff sale · 50 lots
@@ -3141,13 +2931,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-hudson-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Auction Hudson\, NJ · Sheriff sale · 49 lots
+SUMMARY:Auction Hudson\, NJ · Sheriff sale · 48 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
  sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 4
- 9 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ 8 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
  t.com/?lang=en#leilao-NJ%7Chudson%7C2027-01-07\n\nData from official count
  y notices and calendars. Date\, place and list may change: always confirm 
  on the official site.
@@ -3158,7 +2948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-morris-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Morris\, NJ · Sheriff sale · 47 lots
@@ -3175,7 +2965,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Orange\, FL · Tax deed · 41 lots
@@ -3193,7 +2983,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-pa-schuylkill-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Schuylkill\, PA · Tax deed · 37 lots
@@ -3210,7 +3000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-atlantic-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Atlantic\, NJ · Sheriff sale · 22 lots
@@ -3228,7 +3018,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-la-orleans-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Orleans\, LA · Sheriff sale · 14 lots
@@ -3247,7 +3037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Lee\, FL · Foreclosure · 10 lots
@@ -3265,7 +3055,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-collier-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Collier\, FL · Foreclosure · 8 lots
@@ -3282,7 +3072,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Duval\, FL · Foreclosure · 8 lots
@@ -3300,7 +3090,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 6 lots
@@ -3319,7 +3109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-shelby-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Shelby\, IN · Sheriff sale · 6 lots
@@ -3335,7 +3125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-guilford-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Guilford\, NC · Tax deed · 6 lots
@@ -3352,7 +3142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-boone-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Boone\, IN · Sheriff sale · 5 lots
@@ -3368,7 +3158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Pasco\, FL · Foreclosure · 3 lots
@@ -3385,8 +3175,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pinellas-20270107@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Pinellas\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
+ od=PREVIEW&AUCTIONDATE=01/07/2027\nSee it on BLR Vitrine: https://www.blrd
+ evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-07\n\nData from off
+ icial county notices and calendars. Date\, place and list may change: alwa
+ ys confirm on the official site.
+LOCATION:Pinellas County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
+ 07
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-mn-stearns-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 3 lots
@@ -3402,27 +3211,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-pinellas-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Auction Pinellas\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
- od=PREVIEW&AUCTIONDATE=01/07/2027\nSee it on BLR Vitrine: https://www.blrd
- evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-07\n\nData from off
- icial county notices and calendars. Date\, place and list may change: alwa
- ys confirm on the official site.
-LOCATION:Pinellas County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
- 07
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-polk-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Polk\, FL · Foreclosure · 2 lots
@@ -3440,7 +3230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-calvert-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Calvert\, MD · Sheriff sale · 2 lots
@@ -3458,7 +3248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-stmarys-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction St. Mary's\, MD · Sheriff sale · 2 lots
@@ -3476,7 +3266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-henry-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Henry\, IN · Sheriff sale · 2 lots
@@ -3492,7 +3282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-rush-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Rush\, IN · Sheriff sale · 2 lots
@@ -3508,7 +3298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-tipton-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Tipton\, IN · Sheriff sale · 2 lots
@@ -3524,7 +3314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-gloucester-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Gloucester\, NJ · Sheriff sale · 2 lots
@@ -3542,7 +3332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 2 lots
@@ -3559,7 +3349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampshire-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Hampshire\, MA · Sheriff sale · 2 lots
@@ -3576,7 +3366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 2 lots
@@ -3593,7 +3383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-suffolk-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Suffolk\, MA · Sheriff sale · 2 lots
@@ -3610,7 +3400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Manatee\, FL · Foreclosure · 1 lot
@@ -3629,7 +3419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-nassau-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Nassau\, FL · Foreclosure · 1 lot
@@ -3647,7 +3437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-cleburne-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Cleburne\, AR · Tax deed · 1 lot
@@ -3664,7 +3454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-carroll-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Carroll\, NH · Sheriff sale · 1 lot
@@ -3681,7 +3471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-rockingham-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Rockingham\, NH · Sheriff sale · 1 lot
@@ -3698,7 +3488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-washington-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Washington\, NC · Tax deed · 1 lot
@@ -3715,7 +3505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-barnstable-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Barnstable\, MA · Sheriff sale · 1 lot
@@ -3732,7 +3522,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampden-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Hampden\, MA · Sheriff sale · 1 lot
@@ -3749,7 +3539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-worcester-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Worcester\, MA · Sheriff sale · 1 lot
@@ -3766,7 +3556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-boone-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Boone\, WV · Sheriff sale · 1 lot
@@ -3782,7 +3572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Charlotte\, FL · Foreclosure
@@ -3801,7 +3591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction Sarasota\, FL · Foreclosure
@@ -3820,7 +3610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stjohns-20270107@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Auction St. Johns\, FL · Foreclosure
@@ -3839,7 +3629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-bergen-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Bergen\, NJ · Sheriff sale · 91 lots
@@ -3856,7 +3646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ky-jefferson-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Jefferson\, KY · Sheriff sale · 42 lots
@@ -3874,7 +3664,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-summit-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Summit\, OH · Sheriff sale · 16 lots
@@ -3890,7 +3680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-forsyth-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Forsyth\, NC · Tax deed · 11 lots
@@ -3906,8 +3696,27 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-flagler-20270108@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Auction Flagler\, FL · Foreclosure · 5 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 5\nOfficial auctio
+ n site: https://flagler.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/08/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-08\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Flagler County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-0
+ 8
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 5 lots
@@ -3925,27 +3734,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-flagler-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Auction Flagler\, FL · Foreclosure · 4 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
- n site: https://flagler.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
- d=PREVIEW&AUCTIONDATE=01/08/2027\nSee it on BLR Vitrine: https://www.blrde
- velopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-08\n\nData from offic
- ial county notices and calendars. Date\, place and list may change: always
-  confirm on the official site.
-LOCATION:Flagler County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-0
- 8
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-ia-pottawattamie-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Pottawattamie\, IA · Sheriff sale · 4 lots
@@ -3962,8 +3752,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-polk-20270108@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Auction Polk\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
+ REVIEW&AUCTIONDATE=01/08/2027\nSee it on BLR Vitrine: https://www.blrdevel
+ opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-08\n\nData from official co
+ unty notices and calendars. Date\, place and list may change: always confi
+ rm on the official site.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-08
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-volusia-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Volusia\, FL · Foreclosure · 3 lots
@@ -3981,26 +3789,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-polk-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Auction Polk\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
- REVIEW&AUCTIONDATE=01/08/2027\nSee it on BLR Vitrine: https://www.blrdevel
- opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-08\n\nData from official co
- unty notices and calendars. Date\, place and list may change: always confi
- rm on the official site.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-08
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-sarasota-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 1 lot
@@ -4019,7 +3809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-merrimack-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Merrimack\, NH · Sheriff sale · 1 lot
@@ -4036,7 +3826,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-rockingham-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Rockingham\, NH · Sheriff sale · 1 lot
@@ -4053,7 +3843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -4070,7 +3860,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-barnstable-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Barnstable\, MA · Sheriff sale · 1 lot
@@ -4087,7 +3877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 1 lot
@@ -4104,7 +3894,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampden-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Hampden\, MA · Sheriff sale · 1 lot
@@ -4121,7 +3911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-plymouth-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Plymouth\, MA · Sheriff sale · 1 lot
@@ -4138,7 +3928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wa-snohomish-20270108@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Auction Snohomish\, WA · Sheriff sale · 1 lot
@@ -4154,8 +3944,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-charlotte-20270108@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Auction Charlotte\, FL · Foreclosure
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
+ al auction site: https://charlotte.realforeclose.com/index.cfm?zaction=AUC
+ TION&Zmethod=PREVIEW&AUCTIONDATE=01/08/2027\nSee it on BLR Vitrine: https:
+ //www.blrdevelopment.com/?lang=en#leilao-FL%7Ccharlotte%7C2027-01-08\n\nDa
+ ta from official county notices and calendars. Date\, place and list may c
+ hange: always confirm on the official site.
+LOCATION:Charlotte County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Ccharlotte%7C2027-01
+ -08
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-nj-monmouth-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Monmouth\, NJ · Sheriff sale · 72 lots
@@ -4173,7 +3982,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wa-thurston-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Thurston\, WA · Tax deed · 58 lots
@@ -4190,7 +3999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-salem-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Salem\, NJ · Sheriff sale · 25 lots
@@ -4206,7 +4015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Duval\, FL · Foreclosure · 13 lots
@@ -4224,7 +4033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-cuyahoga-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Cuyahoga\, OH · Sheriff sale · 13 lots
@@ -4241,7 +4050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stlucie-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Saint Lucie\, FL · Tax deed · 8 lots
@@ -4260,8 +4069,26 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pasco-20270111@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Auction Pasco\, FL · Foreclosure · 8 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 8\nOfficial auctio
+ n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
+ PREVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: https://www.blrdeve
+ lopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-11\n\nData from official 
+ county notices and calendars. Date\, place and list may change: always con
+ firm on the official site.
+LOCATION:Pasco County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-11
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-nj-warren-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Warren\, NJ · Sheriff sale · 6 lots
@@ -4276,26 +4103,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-pasco-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Auction Pasco\, FL · Foreclosure · 4 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
- n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
- PREVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: https://www.blrdeve
- lopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-11\n\nData from official 
- county notices and calendars. Date\, place and list may change: always con
- firm on the official site.
-LOCATION:Pasco County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-11
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-wv-berkeley-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Berkeley\, WV · Sheriff sale · 4 lots
@@ -4311,8 +4120,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-polk-20270111@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Auction Polk\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
+ REVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: https://www.blrdevel
+ opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-11\n\nData from official co
+ unty notices and calendars. Date\, place and list may change: always confi
+ rm on the official site.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-11
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-charlotte-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 2 lots
@@ -4331,7 +4158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-sullivan-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Sullivan\, NH · Sheriff sale · 2 lots
@@ -4348,7 +4175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ok-delaware-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Delaware\, OK · Sheriff sale · 2 lots
@@ -4365,7 +4192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-kanawha-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Kanawha\, WV · Sheriff sale · 2 lots
@@ -4381,26 +4208,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-polk-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+UID:blr-fl-hillsborough-20270111@blrdevelopment.com
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Auction Polk\, FL · Foreclosure · 1 lot
+SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
  ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
- REVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: https://www.blrdevel
- opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-11\n\nData from official co
- unty notices and calendars. Date\, place and list may change: always confi
- rm on the official site.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-11
+ n site: https://hillsborough.realforeclose.com/index.cfm?zaction=AUCTION&Z
+ method=PREVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: https://www.
+ blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027-01-11\n\nData 
+ from official county notices and calendars. Date\, place and list may chan
+ ge: always confirm on the official site.
+LOCATION:Hillsborough County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027
+ -01-11
 CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -4419,7 +4247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-coos-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Coos\, NH · Sheriff sale · 1 lot
@@ -4435,7 +4263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-hampden-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Hampden\, MA · Sheriff sale · 1 lot
@@ -4452,7 +4280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-worcester-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Worcester\, MA · Sheriff sale · 1 lot
@@ -4469,7 +4297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-mercer-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Mercer\, WV · Sheriff sale · 1 lot
@@ -4485,7 +4313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-morgan-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Auction Morgan\, WV · Sheriff sale · 1 lot
@@ -4500,27 +4328,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-hillsborough-20270111@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Auction Hillsborough\, FL · Foreclosure
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
- al auction site: https://hillsborough.realforeclose.com/index.cfm?zaction=
- AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/11/2027\nSee it on BLR Vitrine: htt
- ps://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027-01-11
- \n\nData from official county notices and calendars. Date\, place and list
-  may change: always confirm on the official site.
-LOCATION:Hillsborough County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027
- -01-11
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-de-newcastle-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction New Castle\, DE · Tax deed · 65 lots
@@ -4537,7 +4346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Lee\, FL · Tax deed · 51 lots
@@ -4555,7 +4364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-howard-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Howard\, IN · Sheriff sale · 21 lots
@@ -4571,7 +4380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-passaic-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Passaic\, NJ · Sheriff sale · 18 lots
@@ -4588,7 +4397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-il-lake-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Lake\, IL · Sheriff sale · 13 lots
@@ -4604,7 +4413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-scott-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Scott\, IA · Sheriff sale · 8 lots
@@ -4620,7 +4429,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-dc-districtofcolumbia-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction District of Columbia\, DC · Sheriff sale · 6 lots
@@ -4639,7 +4448,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Duval\, FL · Foreclosure · 5 lots
@@ -4656,8 +4465,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-orange-20270112@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Auction Orange\, FL · Foreclosure · 5 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 5\nOfficial auctio
+ n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
+ Zmethod=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www
+ .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-12\n\nData from 
+ official county notices and calendars. Date\, place and list may change: a
+ lways confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-12
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-in-lawrence-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Lawrence\, IN · Sheriff sale · 5 lots
@@ -4674,7 +4501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-scott-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Scott\, IN · Sheriff sale · 5 lots
@@ -4690,7 +4517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ky-kenton-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Kenton\, KY · Sheriff sale · 5 lots
@@ -4705,31 +4532,13 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-orange-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+UID:blr-fl-hillsborough-20270112@blrdevelopment.com
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Auction Orange\, FL · Foreclosure · 4 lots
+SUMMARY:Auction Hillsborough\, FL · Foreclosure · 4 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
  ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
- n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
- Zmethod=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-12\n\nData from 
- official county notices and calendars. Date\, place and list may change: a
- lways confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-12
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-hillsborough-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
  n site: https://hillsborough.realforeclose.com/index.cfm?zaction=AUCTION&Z
  method=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.
  blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027-01-12\n\nData 
@@ -4742,8 +4551,45 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pinellas-20270112@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Auction Pinellas\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
+ od=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.blrd
+ evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-12\n\nData from off
+ icial county notices and calendars. Date\, place and list may change: alwa
+ ys confirm on the official site.
+LOCATION:Pinellas County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
+ 12
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-polk-20270112@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Auction Polk\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
+ REVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.blrdevel
+ opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-12\n\nData from official co
+ unty notices and calendars. Date\, place and list may change: always confi
+ rm on the official site.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-12
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-ia-woodbury-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Woodbury\, IA · Sheriff sale · 3 lots
@@ -4759,45 +4605,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-pinellas-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+UID:blr-fl-manatee-20270112@blrdevelopment.com
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Auction Pinellas\, FL · Foreclosure · 2 lots
+SUMMARY:Auction Manatee\, FL · Foreclosure · 2 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
  ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
- od=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.blrd
- evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-12\n\nData from off
- icial county notices and calendars. Date\, place and list may change: alwa
- ys confirm on the official site.
-LOCATION:Pinellas County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
- 12
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-polk-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Auction Polk\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
- REVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.blrdevel
- opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-12\n\nData from official co
- unty notices and calendars. Date\, place and list may change: always confi
- rm on the official site.
-LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-12
+ n site: https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/12/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-12\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Manatee County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-1
+ 2
 CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-clermont-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Clermont\, OH · Sheriff sale · 2 lots
@@ -4814,7 +4642,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-owen-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Owen\, IN · Sheriff sale · 2 lots
@@ -4830,7 +4658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 2 lots
@@ -4846,7 +4674,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
@@ -4864,7 +4692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Volusia\, FL · Tax deed · 1 lot
@@ -4882,7 +4710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-grafton-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Grafton\, NH · Sheriff sale · 1 lot
@@ -4899,7 +4727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-suffolk-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Suffolk\, MA · Sheriff sale · 1 lot
@@ -4916,7 +4744,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 1 lot
@@ -4933,7 +4761,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-cabell-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Cabell\, WV · Sheriff sale · 1 lot
@@ -4949,7 +4777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-flagler-20270112@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Auction Flagler\, FL · Tax deed
@@ -4967,13 +4795,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-palmbeach-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Auction Palm Beach\, FL · Tax deed · 45 lots
+SUMMARY:Auction Palm Beach\, FL · Tax deed · 66 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
  \nGroup: Tax sales\nWhere: online\nRegistration until: 01/12/2027\nPublish
- ed lots: 45 · 29 meet BLR criteria\nOfficial auction site: https://palmbe
+ ed lots: 66 · 29 meet BLR criteria\nOfficial auction site: https://palmbe
  ach.realtaxdeed.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=
  01/13/2027\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en
  #leilao-FL%7Cpalmbeach%7C2027-01-13\n\nData from official county notices a
@@ -4987,7 +4815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-cumberland-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Cumberland\, NJ · Sheriff sale · 35 lots
@@ -5005,7 +4833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-lorain-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Lorain\, OH · Sheriff sale · 21 lots
@@ -5021,7 +4849,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-montgomery-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Montgomery\, IN · Sheriff sale · 10 lots
@@ -5038,7 +4866,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-hunterdon-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Hunterdon\, NJ · Sheriff sale · 7 lots
@@ -5055,7 +4883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Duval\, FL · Tax deed · 6 lots
@@ -5071,8 +4899,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-orange-20270113@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Auction Orange\, FL · Foreclosure · 6 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 6\nOfficial auctio
+ n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
+ Zmethod=PREVIEW&AUCTIONDATE=01/13/2027\nSee it on BLR Vitrine: https://www
+ .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-13\n\nData from 
+ official county notices and calendars. Date\, place and list may change: a
+ lways confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-13
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-in-delaware-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Delaware\, IN · Sheriff sale · 6 lots
@@ -5089,7 +4935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stlouis-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction St. Louis\, MN · Sheriff sale · 6 lots
@@ -5106,7 +4952,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-la-ascension-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Ascension\, LA · Sheriff sale · 6 lots
@@ -5124,8 +4970,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-hillsborough-20270113@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Auction Hillsborough\, FL · Foreclosure · 5 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 5\nOfficial auctio
+ n site: https://hillsborough.realforeclose.com/index.cfm?zaction=AUCTION&Z
+ method=PREVIEW&AUCTIONDATE=01/13/2027\nSee it on BLR Vitrine: https://www.
+ blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027-01-13\n\nData 
+ from official county notices and calendars. Date\, place and list may chan
+ ge: always confirm on the official site.
+LOCATION:Hillsborough County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027
+ -01-13
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-in-fayette-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Fayette\, IN · Sheriff sale · 5 lots
@@ -5142,7 +5007,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-sd-minnehaha-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Minnehaha\, SD · Sheriff sale · 5 lots
@@ -5159,7 +5024,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 5 lots
@@ -5175,26 +5040,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-orange-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Auction Orange\, FL · Foreclosure · 4 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
- n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
- Zmethod=PREVIEW&AUCTIONDATE=01/13/2027\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-13\n\nData from 
- official county notices and calendars. Date\, place and list may change: a
- lways confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-13
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-la-stjohnthebaptist-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction St. John the Baptist\, LA · Sheriff sale · 4 lots
@@ -5210,27 +5057,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-hillsborough-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Auction Hillsborough\, FL · Foreclosure · 3 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
- n site: https://hillsborough.realforeclose.com/index.cfm?zaction=AUCTION&Z
- method=PREVIEW&AUCTIONDATE=01/13/2027\nSee it on BLR Vitrine: https://www.
- blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027-01-13\n\nData 
- from official county notices and calendars. Date\, place and list may chan
- ge: always confirm on the official site.
-LOCATION:Hillsborough County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Chillsborough%7C2027
- -01-13
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-manatee-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Manatee\, FL · Foreclosure · 3 lots
@@ -5249,7 +5077,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ok-tulsa-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Tulsa\, OK · Sheriff sale · 3 lots
@@ -5265,7 +5093,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 2 lots
@@ -5284,7 +5112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Pasco\, FL · Foreclosure · 2 lots
@@ -5302,7 +5130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Pinellas\, FL · Foreclosure · 2 lots
@@ -5321,7 +5149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-cass-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Cass\, IN · Sheriff sale · 2 lots
@@ -5337,7 +5165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-columbia-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Columbia\, FL · Foreclosure · 1 lot
@@ -5353,8 +5181,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-volusia-20270113@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://volusia.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/13/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-13\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Volusia County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-1
+ 3
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-nh-merrimack-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Merrimack\, NH · Sheriff sale · 1 lot
@@ -5371,7 +5218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-co-delta-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Delta\, CO · Trustee sale · 1 lot
@@ -5387,7 +5234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-co-montezuma-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Montezuma\, CO · Trustee sale · 1 lot
@@ -5404,7 +5251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Clay\, FL · Tax deed
@@ -5422,7 +5269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270113@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Auction Sarasota\, FL · Foreclosure
@@ -5441,7 +5288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-burlington-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Burlington\, NJ · Sheriff sale · 32 lots
@@ -5459,7 +5306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-atlantic-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Atlantic\, NJ · Sheriff sale · 27 lots
@@ -5477,7 +5324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Duval\, FL · Foreclosure · 8 lots
@@ -5495,7 +5342,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-knox-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Knox\, IN · Sheriff sale · 8 lots
@@ -5511,7 +5358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Lee\, FL · Foreclosure · 6 lots
@@ -5529,7 +5376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-warrick-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Warrick\, IN · Sheriff sale · 5 lots
@@ -5545,8 +5392,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-orange-20270114@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Auction Orange\, FL · Foreclosure · 4 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
+ n site: https://orange.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod
+ =PREVIEW&AUCTIONDATE=01/14/2027\nSee it on BLR Vitrine: https://www.blrdev
+ elopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-14\n\nData from officia
+ l county notices and calendars. Date\, place and list may change: always c
+ onfirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-14
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-pasco-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Pasco\, FL · Tax deed · 4 lots
@@ -5564,7 +5429,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 4 lots
@@ -5580,7 +5445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 3 lots
@@ -5599,7 +5464,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-collier-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Collier\, FL · Foreclosure · 3 lots
@@ -5615,8 +5480,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pinellas-20270114@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Auction Pinellas\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
+ od=PREVIEW&AUCTIONDATE=01/14/2027\nSee it on BLR Vitrine: https://www.blrd
+ evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-14\n\nData from off
+ icial county notices and calendars. Date\, place and list may change: alwa
+ ys confirm on the official site.
+LOCATION:Pinellas County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
+ 14
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-wv-cabell-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Cabell\, WV · Sheriff sale · 3 lots
@@ -5632,7 +5516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 2 lots
@@ -5650,45 +5534,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-orange-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Auction Orange\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://orange.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod
- =PREVIEW&AUCTIONDATE=01/14/2027\nSee it on BLR Vitrine: https://www.blrdev
- elopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-14\n\nData from officia
- l county notices and calendars. Date\, place and list may change: always c
- onfirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-14
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-pinellas-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Auction Pinellas\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
- od=PREVIEW&AUCTIONDATE=01/14/2027\nSee it on BLR Vitrine: https://www.blrd
- evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-14\n\nData from off
- icial county notices and calendars. Date\, place and list may change: alwa
- ys confirm on the official site.
-LOCATION:Pinellas County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
- 14
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-stjohns-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction St. Johns\, FL · Foreclosure · 2 lots
@@ -5707,7 +5554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-volusia-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Volusia\, FL · Foreclosure · 2 lots
@@ -5726,7 +5573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-suffolk-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Suffolk\, MA · Sheriff sale · 2 lots
@@ -5743,7 +5590,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-nassau-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Nassau\, FL · Foreclosure · 1 lot
@@ -5761,7 +5608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-hillsborough-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Hillsborough\, NH · Sheriff sale · 1 lot
@@ -5778,7 +5625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-middlesex-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Middlesex\, MA · Sheriff sale · 1 lot
@@ -5795,7 +5642,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-norfolk-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Norfolk\, MA · Sheriff sale · 1 lot
@@ -5812,7 +5659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ny-erie-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Erie\, NY · Sheriff sale · 1 lot
@@ -5828,7 +5675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 1 lot
@@ -5845,7 +5692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-berkeley-20270114@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Auction Berkeley\, WV · Sheriff sale · 1 lot
@@ -5862,7 +5709,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-summit-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Summit\, OH · Sheriff sale · 10 lots
@@ -5878,7 +5725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-madison-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Madison\, IN · Sheriff sale · 8 lots
@@ -5895,7 +5742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-monroe-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Monroe\, IN · Sheriff sale · 5 lots
@@ -5911,7 +5758,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Polk\, FL · Foreclosure · 4 lots
@@ -5928,8 +5775,45 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-flagler-20270115@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Auction Flagler\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://flagler.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/15/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-15\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Flagler County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-1
+ 5
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-orange-20270115@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Auction Orange\, FL · Foreclosure · 2 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
+ n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
+ Zmethod=PREVIEW&AUCTIONDATE=01/15/2027\nSee it on BLR Vitrine: https://www
+ .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-15\n\nData from 
+ official county notices and calendars. Date\, place and list may change: a
+ lways confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-15
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-pa-delaware-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Delaware\, PA · Sheriff sale · 2 lots
@@ -5946,7 +5830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-suffolk-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Suffolk\, MA · Sheriff sale · 2 lots
@@ -5963,7 +5847,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-de-newcastle-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction New Castle\, DE · Sheriff sale · 2 lots
@@ -5980,7 +5864,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Clay\, FL · Foreclosure · 1 lot
@@ -5997,27 +5881,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-flagler-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Auction Flagler\, FL · Foreclosure · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://flagler.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
- d=PREVIEW&AUCTIONDATE=01/15/2027\nSee it on BLR Vitrine: https://www.blrde
- velopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-15\n\nData from offic
- ial county notices and calendars. Date\, place and list may change: always
-  confirm on the official site.
-LOCATION:Flagler County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cflagler%7C2027-01-1
- 5
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
@@ -6035,26 +5900,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-orange-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Auction Orange\, FL · Foreclosure · 1 lot
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
- n site: https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&
- Zmethod=PREVIEW&AUCTIONDATE=01/15/2027\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-15\n\nData from 
- official county notices and calendars. Date\, place and list may change: a
- lways confirm on the official site.
-LOCATION:Orange County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-15
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-fl-volusia-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -6073,7 +5920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-osceola-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Osceola\, FL · Tesouro dos EUA · 1 lot
@@ -6091,7 +5938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -6108,7 +5955,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-berkshire-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Berkshire\, MA · Sheriff sale · 1 lot
@@ -6125,7 +5972,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-bristol-20270115@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Auction Bristol\, MA · Sheriff sale · 1 lot
@@ -6142,7 +5989,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270116@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Auction Baxter\, AR · Tax deed · 2 lots
@@ -6158,7 +6005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270116@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 1 lot
@@ -6174,7 +6021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-stjohns-20270117@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Auction St. Johns\, FL · Foreclosure · 1 lot
@@ -6193,7 +6040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-chicot-20270117@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Auction Chicot\, AR · Tax deed · 1 lot
@@ -6209,7 +6056,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-jefferson-20270117@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Auction Jefferson\, AR · Tax deed · 1 lot
@@ -6226,7 +6073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270117@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 1 lot
@@ -6242,7 +6089,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270118@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 1 lot
@@ -6261,7 +6108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270118@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Auction Duval\, FL · Foreclosure
@@ -6279,7 +6126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-essex-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Essex\, NJ · Sheriff sale · 71 lots
@@ -6296,7 +6143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-de-sussex-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Sussex\, DE · Sheriff sale · 23 lots
@@ -6312,7 +6159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-passaic-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Passaic\, NJ · Sheriff sale · 15 lots
@@ -6329,7 +6176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-washington-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Washington\, IN · Sheriff sale · 7 lots
@@ -6346,7 +6193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-sarasota-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Sarasota\, FL · Foreclosure · 6 lots
@@ -6365,7 +6212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-orange-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Orange\, IN · Sheriff sale · 6 lots
@@ -6381,7 +6228,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 5 lots
@@ -6398,7 +6245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-polk-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Polk\, FL · Foreclosure · 4 lots
@@ -6416,7 +6263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Duval\, FL · Foreclosure · 3 lots
@@ -6434,7 +6281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-spencer-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Spencer\, IN · Sheriff sale · 3 lots
@@ -6451,7 +6298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ok-custer-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Custer\, OK · Sheriff sale · 3 lots
@@ -6467,7 +6314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-orange-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Orange\, FL · Foreclosure · 2 lots
@@ -6485,7 +6332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-clermont-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Clermont\, OH · Sheriff sale · 2 lots
@@ -6502,7 +6349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ia-woodbury-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Woodbury\, IA · Sheriff sale · 2 lots
@@ -6519,7 +6366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-berkeley-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Berkeley\, WV · Sheriff sale · 2 lots
@@ -6536,7 +6383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
@@ -6555,7 +6402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-manatee-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Manatee\, FL · Foreclosure · 1 lot
@@ -6573,8 +6420,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-pinellas-20270119@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Auction Pinellas\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
+ od=PREVIEW&AUCTIONDATE=01/19/2027\nSee it on BLR Vitrine: https://www.blrd
+ evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-19\n\nData from off
+ icial county notices and calendars. Date\, place and list may change: alwa
+ ys confirm on the official site.
+LOCATION:Pinellas County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
+ 19
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-volusia-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Volusia\, FL · Foreclosure · 1 lot
@@ -6593,7 +6459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-md-washington-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Washington\, MD · Sheriff sale · 1 lot
@@ -6611,7 +6477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-fulton-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Fulton\, IN · Sheriff sale · 1 lot
@@ -6627,7 +6493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-pulaski-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Pulaski\, IN · Sheriff sale · 1 lot
@@ -6644,7 +6510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Baxter\, AR · Tax deed · 1 lot
@@ -6660,7 +6526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-strafford-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Strafford\, NH · Sheriff sale · 1 lot
@@ -6677,7 +6543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ma-norfolk-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Norfolk\, MA · Sheriff sale · 1 lot
@@ -6694,7 +6560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-wv-cabell-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Cabell\, WV · Sheriff sale · 1 lot
@@ -6710,7 +6576,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ct-northwesthills-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Northwest Hills\, CT · Tax deed
@@ -6727,7 +6593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270119@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Auction Pasco\, FL · Foreclosure
@@ -6745,7 +6611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-camden-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Camden\, NJ · Sheriff sale · 62 lots
@@ -6762,7 +6628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pinellas-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Pinellas\, FL · Tax deed · 30 lots
@@ -6780,25 +6646,8 @@ CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-nj-union-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Auction Union\, NJ · Sheriff sale · 28 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
- sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
- 8 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
- t.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-20\n\nData from official county
-  notices and calendars. Date\, place and list may change: always confirm o
- n the official site.
-LOCATION:Union County\, NJ · salesweb.civilview.com
-URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-20
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-nj-gloucester-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Gloucester\, NJ · Sheriff sale · 27 lots
@@ -6815,8 +6664,25 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-nj-union-20270120@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Auction Union\, NJ · Sheriff sale · 27 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
+ 7 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ t.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-20\n\nData from official county
+  notices and calendars. Date\, place and list may change: always confirm o
+ n the official site.
+LOCATION:Union County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cunion%7C2027-01-20
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-ok-tulsa-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Tulsa\, OK · Sheriff sale · 16 lots
@@ -6832,7 +6698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nj-capemay-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Cape May\, NJ · Sheriff sale · 14 lots
@@ -6850,7 +6716,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-oh-medina-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Medina\, OH · Sheriff sale · 13 lots
@@ -6866,7 +6732,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stlouis-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction St. Louis\, MN · Sheriff sale · 9 lots
@@ -6883,7 +6749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-harrison-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Harrison\, IN · Sheriff sale · 8 lots
@@ -6900,7 +6766,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-clay-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Clay\, IN · Sheriff sale · 7 lots
@@ -6916,7 +6782,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-in-perry-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Perry\, IN · Sheriff sale · 7 lots
@@ -6931,8 +6797,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-manatee-20270120@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Auction Manatee\, FL · Foreclosure · 4 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 4\nOfficial auctio
+ n site: https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-20\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Manatee County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-2
+ 0
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-fl-orange-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Orange\, FL · Foreclosure · 4 lots
@@ -6949,8 +6834,27 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-volusia-20270120@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Auction Volusia\, FL · Foreclosure · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://volusia.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-20\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Volusia County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-2
+ 0
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-oh-logan-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Logan\, OH · Sheriff sale · 3 lots
@@ -6966,7 +6870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-co-delta-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Delta\, CO · Trustee sale · 3 lots
@@ -6981,46 +6885,8 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-manatee-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Auction Manatee\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
- d=PREVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www.blrde
- velopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-20\n\nData from offic
- ial county notices and calendars. Date\, place and list may change: always
-  confirm on the official site.
-LOCATION:Manatee County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cmanatee%7C2027-01-2
- 0
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blr-fl-volusia-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Auction Volusia\, FL · Foreclosure · 2 lots
-DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
- n site: https://volusia.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
- d=PREVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www.blrde
- velopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-20\n\nData from offic
- ial county notices and calendars. Date\, place and list may change: always
-  confirm on the official site.
-LOCATION:Volusia County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-2
- 0
-CATEGORIES:Foreclosure
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:blr-oh-allen-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Allen\, OH · Sheriff sale · 2 lots
@@ -7036,7 +6902,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-charlotte-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Charlotte\, FL · Foreclosure · 1 lot
@@ -7055,7 +6921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-clay-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Clay\, FL · Foreclosure · 1 lot
@@ -7073,7 +6939,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-duval-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Duval\, FL · Foreclosure · 1 lot
@@ -7091,7 +6957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-hillsborough-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Hillsborough\, FL · Foreclosure · 1 lot
@@ -7110,7 +6976,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-pasco-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Pasco\, FL · Foreclosure · 1 lot
@@ -7127,8 +6993,26 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:blr-fl-polk-20270120@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Auction Polk\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=P
+ REVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www.blrdevel
+ opment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-20\n\nData from official co
+ unty notices and calendars. Date\, place and list may change: always confi
+ rm on the official site.
+LOCATION:Polk County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-20
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:blr-md-baltimore-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Baltimore\, MD · Sheriff sale · 1 lot
@@ -7146,7 +7030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nh-merrimack-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Merrimack\, NH · Sheriff sale · 1 lot
@@ -7163,7 +7047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-or-jackson-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Jackson\, OR · Sheriff sale · 1 lot
@@ -7181,7 +7065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-mn-stearns-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
+DTSTAMP:20261223T020157Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Auction Stearns\, MN · Sheriff sale · 1 lot
@@ -7197,20 +7081,382 @@ CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blr-fl-polk-20270120@blrdevelopment.com
-DTSTAMP:20261222T013848Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Auction Polk\, FL · Foreclosure
+UID:blr-in-stjoseph-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction St Joseph\, IN · Sheriff sale · 47 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 47
+ \nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN
+ %7Cstjoseph%7C2027-01-21\n\nData from official county notices and calendar
+ s. Date\, place and list may change: always confirm on the official site.
+LOCATION:St Joseph County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cstjoseph%7C2027-01-
+ 21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-orange-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Orange\, FL · Tax deed · 39 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: online\nRegistration until: 01/20/2027\nPublish
+ ed lots: 39\nOfficial auction site: https://orange.realtaxdeed.com/index.c
+ fm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR V
+ itrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-
+ 01-21\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-21
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-atlantic-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Atlantic\, NJ · Sheriff sale · 27 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
+ 7 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ t.com/?lang=en#leilao-NJ%7Catlantic%7C2027-01-21\n\nData from official cou
+ nty notices and calendars. Date\, place and list may change: always confir
+ m on the official site.
+LOCATION:Atlantic County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Catlantic%7C2027-01-
+ 21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-hudson-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Hudson\, NJ · Sheriff sale · 26 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 2
+ 6 · 1 meet BLR criteria\nSee it on BLR Vitrine: https://www.blrdevelopmen
+ t.com/?lang=en#leilao-NJ%7Chudson%7C2027-01-21\n\nData from official count
+ y notices and calendars. Date\, place and list may change: always confirm 
+ on the official site.
+LOCATION:Hudson County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Chudson%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nj-morris-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Morris\, NJ · Sheriff sale · 15 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 1
+ 5\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-N
+ J%7Cmorris%7C2027-01-21\n\nData from official county notices and calendars
+ . Date\, place and list may change: always confirm on the official site.
+LOCATION:Morris County\, NJ · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NJ%7Cmorris%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-vigo-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Vigo\, IN · Sheriff sale · 13 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 13
+ \nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN
+ %7Cvigo%7C2027-01-21\n\nData from official county notices and calendars. D
+ ate\, place and list may change: always confirm on the official site.
+LOCATION:Vigo County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cvigo%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-hendricks-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Hendricks\, IN · Sheriff sale · 9 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 9\
+ nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN%
+ 7Chendricks%7C2027-01-21\n\nData from official county notices and calendar
+ s. Date\, place and list may change: always confirm on the official site.
+LOCATION:Hendricks County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Chendricks%7C2027-01
+ -21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-johnson-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Johnson\, IN · Sheriff sale · 7 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 7\
+ nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN%
+ 7Cjohnson%7C2027-01-21\n\nData from official county notices and calendars.
+  Date\, place and list may change: always confirm on the official site.
+LOCATION:Johnson County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cjohnson%7C2027-01-2
+ 1
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-parke-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Parke\, IN · Sheriff sale · 5 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 5\
+ nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN%
+ 7Cparke%7C2027-01-21\n\nData from official county notices and calendars. D
+ ate\, place and list may change: always confirm on the official site.
+LOCATION:Parke County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cparke%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-mn-stearns-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Stearns\, MN · Sheriff sale · 4 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: salesweb.civilview.com\nPublished lots: 4
+ \nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-MN
+ %7Cstearns%7C2027-01-21\n\nData from official county notices and calendars
+ . Date\, place and list may change: always confirm on the official site.
+LOCATION:Stearns County\, MN · salesweb.civilview.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-MN%7Cstearns%7C2027-01-2
+ 1
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-volusia-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Volusia\, FL · Foreclosure · 3 lots
 DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
- ure\nGroup: Foreclosure\nWhere: online\nlot list not published yet\nOffici
- al auction site: https://polk.realforeclose.com/index.cfm?zaction=AUCTION&
- Zmethod=PREVIEW&AUCTIONDATE=01/20/2027\nSee it on BLR Vitrine: https://www
- .blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-20\n\nData from of
- ficial county notices and calendars. Date\, place and list may change: alw
- ays confirm on the official site.
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 3\nOfficial auctio
+ n site: https://volusia.realforeclose.com/index.cfm?zaction=AUCTION&Zmetho
+ d=PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR Vitrine: https://www.blrde
+ velopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-21\n\nData from offic
+ ial county notices and calendars. Date\, place and list may change: always
+  confirm on the official site.
+LOCATION:Volusia County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cvolusia%7C2027-01-2
+ 1
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-vermillion-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Vermillion\, IN · Sheriff sale · 3 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 3\
+ nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN%
+ 7Cvermillion%7C2027-01-21\n\nData from official county notices and calenda
+ rs. Date\, place and list may change: always confirm on the official site.
+LOCATION:Vermillion County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cvermillion%7C2027-0
+ 1-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-pasco-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Pasco\, FL · Foreclosure · 2 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 2\nOfficial auctio
+ n site: https://pasco.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
+ PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR Vitrine: https://www.blrdeve
+ lopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-21\n\nData from official 
+ county notices and calendars. Date\, place and list may change: always con
+ firm on the official site.
+LOCATION:Pasco County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpasco%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-polk-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Polk\, FL · Tax deed · 2 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Foreclosure\nWhere: online\nRegistration until: 01/20/2027\nPubli
+ shed lots: 2\nOfficial auction site: https://polk.realtaxdeed.com/index.cf
+ m?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR Vi
+ trine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-
+ 21\n\nData from official county notices and calendars. Date\, place and li
+ st may change: always confirm on the official site.
 LOCATION:Polk County\, FL · online
-URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-20
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpolk%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-duval-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Duval\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://duval.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=
+ PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR Vitrine: https://www.blrdeve
+ lopment.com/?lang=en#leilao-FL%7Cduval%7C2027-01-21\n\nData from official 
+ county notices and calendars. Date\, place and list may change: always con
+ firm on the official site.
+LOCATION:Duval County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cduval%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-pinellas-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Pinellas\, FL · Foreclosure · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: online\nPublished lots: 1\nOfficial auctio
+ n site: https://pinellas.realforeclose.com/index.cfm?zaction=AUCTION&Zmeth
+ od=PREVIEW&AUCTIONDATE=01/21/2027\nSee it on BLR Vitrine: https://www.blrd
+ evelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-21\n\nData from off
+ icial county notices and calendars. Date\, place and list may change: alwa
+ ys confirm on the official site.
+LOCATION:Pinellas County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Cpinellas%7C2027-01-
+ 21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-in-fountain-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Fountain\, IN · Sheriff sale · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: zeusauction.com (SRI)\nPublished lots: 1\
+ nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-IN%
+ 7Cfountain%7C2027-01-21\n\nData from official county notices and calendars
+ . Date\, place and list may change: always confirm on the official site.
+LOCATION:Fountain County\, IN · zeusauction.com (SRI)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-IN%7Cfountain%7C2027-01-
+ 21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-wv-greenbrier-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Greenbrier\, WV · Sheriff sale · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: in person\nPublished lots: 1\nSee it on B
+ LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cgreenbrier
+ %7C2027-01-21\n\nData from official county notices and calendars. Date\, p
+ lace and list may change: always confirm on the official site.
+LOCATION:Greenbrier County\, WV · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cgreenbrier%7C2027-0
+ 1-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-wv-marion-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Marion\, WV · Sheriff sale · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: in person\nPublished lots: 1\nSee it on B
+ LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cmarion%7C2
+ 027-01-21\n\nData from official county notices and calendars. Date\, place
+  and list may change: always confirm on the official site.
+LOCATION:Marion County\, WV · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-WV%7Cmarion%7C2027-01-21
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ct-naugatuckvalley-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Naugatuck Valley\, CT · Tax deed
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nlot list not published yet\nSee it o
+ n BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-CT%7Cnaugatu
+ ckvalley%7C2027-01-21\n\nData from official county notices and calendars. 
+ Date\, place and list may change: always confirm on the official site.
+LOCATION:Naugatuck Valley County\, CT · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-CT%7Cnaugatuckvalley%7C2
+ 027-01-21
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-collier-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Collier\, FL · Foreclosure
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Foreclos
+ ure\nGroup: Foreclosure\nWhere: no condado (ver edital)\nlot list not publ
+ ished yet\nSee it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#
+ leilao-FL%7Ccollier%7C2027-01-21\n\nData from official county notices and 
+ calendars. Date\, place and list may change: always confirm on the officia
+ l site.
+LOCATION:Collier County\, FL · no condado (ver edital)
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Ccollier%7C2027-01-2
+ 1
+CATEGORIES:Foreclosure
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-or-washington-20270121@blrdevelopment.com
+DTSTAMP:20261223T020157Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Auction Washington\, OR · Sheriff sale
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Sheriff 
+ sale\nGroup: Foreclosure\nWhere: in person\nlot list not published yet\nSe
+ e it on BLR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-OR%7Cw
+ ashington%7C2027-01-21\n\nData from official county notices and calendars.
+  Date\, place and list may change: always confirm on the official site.
+LOCATION:Washington County\, OR · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-OR%7Cwashington%7C2027-0
+ 1-21
 CATEGORIES:Foreclosure
 TRANSP:TRANSPARENT
 END:VEVENT
