@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:blr-ar-fulton-20261227@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Auction Fulton\, AR · Tax deed · 1 lot
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-broward-20261228@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Auction Broward\, FL · Tax deed · 36 lots
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-arkansas-20261231@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Auction Arkansas\, AR · Tax deed · 1 lot
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-chowan-20270104@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Auction Chowan\, NC · Tax deed
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-fl-lee-20270105@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Lee\, FL · Tax deed · 75 lots
@@ -97,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-nc-beaufort-20270105@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Auction Beaufort\, NC · Tax deed · 4 lots
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blr-ar-baxter-20270106@blrdevelopment.com
-DTSTAMP:20261223T020157Z
+DTSTAMP:20261224T012458Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Auction Baxter\, AR · Tax deed · 1 lot
@@ -125,6 +125,92 @@ DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
   may change: always confirm on the official site.
 LOCATION:Baxter County\, AR · online
 URL:https://www.blrdevelopment.com/?lang=en#leilao-AR%7Cbaxter%7C2027-01-06
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-fl-orange-20270107@blrdevelopment.com
+DTSTAMP:20261224T012458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Orange\, FL · Tax deed · 41 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: online\nRegistration until: 01/06/2027\nPublish
+ ed lots: 41\nOfficial auction site: https://orange.realtaxdeed.com/index.c
+ fm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=01/07/2027\nSee it on BLR V
+ itrine: https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-
+ 01-07\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Orange County\, FL · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-FL%7Corange%7C2027-01-07
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-pa-schuylkill-20270107@blrdevelopment.com
+DTSTAMP:20261224T012458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Schuylkill\, PA · Tax deed · 37 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: bid4assets.com\nPublished lots: 37\nSee it on B
+ LR Vitrine: https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cschuylkill
+ %7C2027-01-07\n\nData from official county notices and calendars. Date\, p
+ lace and list may change: always confirm on the official site.
+LOCATION:Schuylkill County\, PA · bid4assets.com
+URL:https://www.blrdevelopment.com/?lang=en#leilao-PA%7Cschuylkill%7C2027-0
+ 1-07
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nc-guilford-20270107@blrdevelopment.com
+DTSTAMP:20261224T012458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Guilford\, NC · Tax deed · 6 lots
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 6\nSee it on BLR Vit
+ rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cguilford%7C2027-
+ 01-07\n\nData from official county notices and calendars. Date\, place and
+  list may change: always confirm on the official site.
+LOCATION:Guilford County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cguilford%7C2027-01-
+ 07
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-ar-cleburne-20270107@blrdevelopment.com
+DTSTAMP:20261224T012458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Cleburne\, AR · Tax deed · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: online\nPublished lots: 1\nSee it on BLR Vitrin
+ e: https://www.blrdevelopment.com/?lang=en#leilao-AR%7Ccleburne%7C2027-01-
+ 07\n\nData from official county notices and calendars. Date\, place and li
+ st may change: always confirm on the official site.
+LOCATION:Cleburne County\, AR · online
+URL:https://www.blrdevelopment.com/?lang=en#leilao-AR%7Ccleburne%7C2027-01-
+ 07
+CATEGORIES:Tax sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blr-nc-washington-20270107@blrdevelopment.com
+DTSTAMP:20261224T012458Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Auction Washington\, NC · Tax deed · 1 lot
+DESCRIPTION:Time: check the notice (the source has no time)\nType: Tax deed
+ \nGroup: Tax sales\nWhere: in person\nPublished lots: 1\nSee it on BLR Vit
+ rine: https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cwashington%7C202
+ 7-01-07\n\nData from official county notices and calendars. Date\, place a
+ nd list may change: always confirm on the official site.
+LOCATION:Washington County\, NC · in person
+URL:https://www.blrdevelopment.com/?lang=en#leilao-NC%7Cwashington%7C2027-0
+ 1-07
 CATEGORIES:Tax sales
 TRANSP:TRANSPARENT
 END:VEVENT
